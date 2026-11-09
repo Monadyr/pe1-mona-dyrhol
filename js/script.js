@@ -1,5 +1,6 @@
 // IMPORT
 import { allProducts, fetchProducts } from "./api.js";
+import { dropdownFooter, footerYear } from "./footer.js";
 
 // DOM
 
@@ -8,5 +9,6 @@ import { allProducts, fetchProducts } from "./api.js";
 // CALL
 
 fetchProducts()
-
+dropdownFooter()
+footerYear()
 
