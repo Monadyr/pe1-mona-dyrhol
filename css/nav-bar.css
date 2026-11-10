@@ -91,6 +91,7 @@
 }
 .menu-el li {
   font-size: 1rem;
+  font-weight: 600;
 }
 .menu-el li:hover {
   color: var(--text_hover);
