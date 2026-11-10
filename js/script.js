@@ -1,5 +1,6 @@
 // IMPORT
 import { allProducts, fetchProducts } from "./api.js";
+import { dropdownFooter, footerYear } from "./footer.js";
 
 // DOM
 const menuBtn = document.querySelector('.menu')
@@ -14,5 +15,6 @@ menuBtn.addEventListener('click', ()=> {
 // CALL
 
 fetchProducts()
-
+dropdownFooter()
+footerYear()
 

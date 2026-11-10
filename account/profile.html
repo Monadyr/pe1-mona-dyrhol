@@ -6,10 +6,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <script type="module" src="https://kit.fontawesome.com/8d67182890.js" crossorigin="anonymous"></script>
   <title>EME | Profile</title>
   <link rel="stylesheet" href="../css/styles.css">
-  
   <link rel="stylesheet" href="../css/nav-bar.css">
+  <link rel="stylesheet" href="../css/footer.css">
   <script type="module" src="../js/script.js"></script>
 </head>
 <body>
@@ -74,6 +75,41 @@
 
   <main></main>
   
-  <footer></footer>
+  <footer>
+    <hr>
+    <div class="footer">
+      <div class="dropdown footer-section">
+        <h3 class="footer-header">Customer service</h3>
+        <div class="dropdown-el">
+          <button class="dropdown-btn">Delivery information</button>
+          <p class="dropdown-body">Estimated delivery is 3-7 days. </br> Free shipping worldwide! 
+          </br> <i>Please note: No real orders will be shipped.</i></p>
+        </div>
+        <div class="dropdown-el">
+          <button class="dropdown-btn">Payment</button>
+          <ul class="dropdown-body list-el">
+            <li><i aria-label="Google pay" class="fa-brands fa-google-pay"></i></li>
+            <li><i aria-label="Apple pay" class="fa-brands fa-apple-pay"></i></li>
+            <li><i aria-label="Invoice" class="fa-solid fa-file-invoice"></i></li>
+            <li><i aria-label="Credit card" class="fa-regular fa-credit-card"></i></li>
+          </ul>
+        </div>
+        <div class="dropdown-el">
+          <button class="dropdown-btn">Contact</button>
+          <a href="mailto:eme@onlineshop.no?subject=Inquiry" aria-label="Send email to online store" class="dropdown-body">Eme@onlineshop.no</a>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3 class="footer-header">Account</h3>
+          <a href="">My account</a>
+      </div>
+      <div class="footer-section">
+        <h3 class="footer-header">More information</h3>
+          <a href="">Term & conditions</a>
+          <a href="./login.html">Privacy</a>
+      </div>
+    </div>
+    <p class="copyright">&copy; <span id="year"> </span> EME </p>
+  </footer>
 </body>
 </html>

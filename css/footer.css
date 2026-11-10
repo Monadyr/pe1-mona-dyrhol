@@ -1,0 +1,95 @@
+.footer{
+  font-family: var(--font_);
+  position: relative;
+  display: grid;
+  text-align: center;
+  gap: 1rem;
+  margin: 0 auto;
+  padding-bottom: 2rem;
+}
+footer hr{
+  border: none;
+  border-top: solid 1px;
+  width: 92%;
+  margin: 2rem auto 1rem;
+
+}
+.footer-header{
+  font-size: clamp(1rem, 3vw, 1.5rem);
+}
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+.footer-section a{
+  padding-top: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+  font-size: clamp(12px, 3vw, 16px);
+  font-weight: 600;
+}
+
+.dropdown {
+  font-size: 16px;
+}
+
+.dropdown-el{
+  overflow: hidden;
+  padding-top: 0.5rem;
+}
+
+.dropdown-btn {
+  font-family: var(--font_);
+  text-align: center;
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.4s ease;
+  font-size: clamp(12px, 3vw, 16px);
+  font-weight: 600;
+}
+.dropdown-btn:hover,
+.footer-section a:hover  {
+  color: var(--text_hover);
+  text-decoration: underline var(--text_hover);
+}
+
+.dropdown-body {
+  display: block;
+  margin: 0 auto;
+  padding: 0 1rem;
+  max-height: 0px;
+  text-align: center;
+  transition: 0.4s ease;
+  font-size: clamp(12px, 3vw, 16px);
+}
+.list-el{
+  list-style: none;
+  display: flex;
+  position: relative;
+  justify-content: center;
+  gap: 8px;
+}
+
+
+.dropdown-body.active {
+  max-height: 300px;
+  padding-top: 0.5rem;
+}
+.dropdown-btn.open {
+  color: var(--text_hover);
+  text-decoration: underline var(--text_hover);
+}
+
+.copyright{
+ text-align: center;
+ font-size: clamp(12px, 3vw, 16px);
+}
+
+@media(min-width:900px){
+  .footer{
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1200px;
+  }
+}
