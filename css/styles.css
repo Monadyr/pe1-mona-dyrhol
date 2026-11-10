@@ -24,3 +24,15 @@ main{
   width: clamp(290px, 92%, 1200px);
   margin: 0 auto;
 }
+
+/* -- Screen Readers 
+REMOVE BEFORE COMMIT -- */ 
+.screen_readers{
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0,0,0,0)
+}
