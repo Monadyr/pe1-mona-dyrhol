@@ -8,25 +8,37 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
   <title>EME</title>
   <link rel="stylesheet" href="css/styles.css">
+  
+  <link rel="stylesheet" href="css/nav-bar.css">
   <script type="module" src="js/script.js"></script>
 </head>
+
 <body>
   <!-- Navigation bar -->
   <header class="header">
 
     <nav class="top-bar">
+    <div class="mobile-menu-container">
+        <button class="menu" >
+          <span class="screen_readers">
+            Menu
+          </span>
+            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="21" height="14" transform="translate(3.5 7)" fill="white"/>
+            <path d="M3.5 21V18.6667H24.5V21H3.5ZM3.5 15.1667V12.8333H24.5V15.1667H3.5ZM3.5 9.33333V7H24.5V9.33333H3.5Z" fill="#1D1B20"/>
+            </svg>
+        </button>
 
-      <button class="menu" >
-        <span class="screen_readers">
-          Menu
-        </span>
-          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="21" height="14" transform="translate(3.5 7)" fill="white"/>
-          <path d="M3.5 21V18.6667H24.5V21H3.5ZM3.5 15.1667V12.8333H24.5V15.1667H3.5ZM3.5 9.33333V7H24.5V9.33333H3.5Z" fill="#1D1B20"/>
-          </svg>
-      </button>
-
-      <a href="./index.html"><span class="logo">EME</span></a>
+        <aside class="menu-el">
+          <ul>
+            <li><a href="">Electronic</a></li>
+            <li><a href="">Beauty</a></li>
+            <li><a href="">Toys</a></li>
+            <li><a href="">Fashion</a></li>
+          </ul>
+        </aside>
+      </div>
+      <a class="logo" href="./index.html"><span>EME</span></a>
 
       <div class="nav-bar">
 
@@ -55,13 +67,10 @@
           </a>
 
       </div>
-
+      <search class="search">
+        <input type="search" aria-label="search products" placeholder="Search product..">
+      </search>
     </nav>
-
-    <search class="search">
-      <input type="search" aria-label="search products" placeholder="Search product..">
-    </search>
-    
   </header>
 
 

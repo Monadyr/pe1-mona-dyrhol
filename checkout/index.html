@@ -8,10 +8,69 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
   <title>EME | Checkout</title>
   <link rel="stylesheet" href="../css/styles.css">
+  
+  <link rel="stylesheet" href="../css/nav-bar.css">
   <script type="module" src="../js/script.js"></script>
 </head>
 <body>
-  <header></header>
+  <!-- Navigation bar -->
+  <header class="header">
+
+    <nav class="top-bar">
+    <div class="mobile-menu-container">
+        <button class="menu" >
+          <span class="screen_readers">
+            Menu
+          </span>
+            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="21" height="14" transform="translate(3.5 7)" fill="white"/>
+            <path d="M3.5 21V18.6667H24.5V21H3.5ZM3.5 15.1667V12.8333H24.5V15.1667H3.5ZM3.5 9.33333V7H24.5V9.33333H3.5Z" fill="#1D1B20"/>
+            </svg>
+        </button>
+
+        <aside class="menu-el">
+          <ul>
+            <li><a href="">Electronic</a></li>
+            <li><a href="">Beauty</a></li>
+            <li><a href="">Toys</a></li>
+            <li><a href="">Fashion</a></li>
+          </ul>
+        </aside>
+      </div>
+      <a class="logo" href="../index.html"><span>EME</span></a>
+
+      <div class="nav-bar">
+
+          <a href="../account/login.html" class="profile">
+            <span class="screen_readers">
+              Profile
+            </span>
+              <svg aria-hidden="true" width="13" height="20" viewBox="0 0 13 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="13" height="19.875" fill="white"/>
+              <path d="M10 4C10 5.933 8.433 7.5 6.5 7.5C4.567 7.5 3 5.933 3 4C3 2.067 4.567 0.5 6.5 0.5C8.433 0.5 10 2.067 10 4Z" stroke="black"/>
+              <path d="M0.5625 19.875C0.562502 4.04167 12.4375 4.04167 12.4375 19.875" stroke="black"/>
+              </svg>
+          </a>
+
+          <a href="../cart/index.html" class="cart">
+            <span class="screen_readers">
+              Shopping cart
+            </span>
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="20" height="19.0767" fill="white"/>
+              <path d="M1 1H4.33333L6.56667 12.1583C6.64287 12.542 6.85159 12.8866 7.15629 13.1319C7.46099 13.3772 7.84225 13.5075 8.23333 13.5H16.3333C16.7244 13.5075 17.1057 13.3772 17.4104 13.1319C17.7151 12.8866 17.9238 12.542 18 12.1583L19.3333 5.16667H5.16667M10.0513 17.2434C10.0513 17.7036 9.67821 18.0767 9.21797 18.0767C8.75773 18.0767 8.38464 17.7036 8.38464 17.2434C8.38464 16.7831 8.75773 16.41 9.21797 16.41C9.67821 16.41 10.0513 16.7831 10.0513 17.2434ZM16.1154 17.2434C16.1154 17.7036 15.7423 18.0767 15.282 18.0767C14.8218 18.0767 14.4487 17.7036 14.4487 17.2434C14.4487 16.7831 14.8218 16.41 15.282 16.41C15.7423 16.41 16.1154 16.7831 16.1154 17.2434Z" stroke-linecap="round" stroke-linejoin="round" stroke="#1E1E1E"/>
+              </svg>
+            <span id="cartCount">
+              0
+            </span>
+          </a>
+
+      </div>
+      <search class="search">
+        <input type="search" aria-label="search products" placeholder="Search product..">
+      </search>
+    </nav>
+  </header>
 
   <main></main>
   

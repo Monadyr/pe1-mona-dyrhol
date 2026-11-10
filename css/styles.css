@@ -4,12 +4,14 @@
   --text_hover: #503929;
   --body_font: "Manrope", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
   --logo_font: "Cormorant Garamond", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --logo_color: #503929
 }
 
 *{
   box-sizing: border-box;
   text-decoration: none;
   list-style: none;
+  color: inherit;
 }
 
 body{
@@ -34,73 +36,4 @@ main{
   border: 0;
   overflow: hidden;
   clip: rect(0,0,0,0)
-}
-
-/* -- LOGO -- */
-.logo{
-  font-family: var(--logo_font);
-  font-weight: 700;
-  font-size: clamp(1.5rem, 6vw, 4rem );
-  color: #000;
-}
-/* -- NAVIGATION BAR -- */
-.header{
-  height: clamp(118px, calc(96.4px + 5.54vw), 152px);
-  position: sticky;
-  top: 0;
-  justify-content: center;
-  align-content: end;
-  background: #fff;
-}
-.top-bar {
-  max-width: 1200px;
-  padding: 0 clamp(16px, 3vw, 80px);
-  display: flex;
-  justify-content: space-between;
-  margin: 0 auto;
-  align-items: end;
-}
-
-.search{
-  width: 100%;
-  border-top: solid 1px #000;
-  border-bottom: solid 1px #000;
-  margin-bottom: 8px;
-}
-
-.search input {
-  width: 100%;
-  border: none;
-  outline-offset: -2px;
-  background-image: url("../assets/Search.png");
-  background-repeat: no-repeat;
-  background-position: left clamp(16px, 3vw, 80px) center;
-  padding: 8px 16px 8px 48px;
-  font-family: inherit;
-}
-
-.cart{
-  position: relative;
-
-}
-#cartCount{
-  font-size: 12px;
-  color: var(--text_hover);
-  position: absolute;
-  right: 4px;
-  bottom: 18px;
-}
-.profile{
-  position: relative;
-}
-.nav-bar {
-  position: relative;
-  display: flex;
-  gap: 16px;
-  align-content: end;
-}
-
-.menu{
-  border: none;
-  background-color: inherit;
 }
