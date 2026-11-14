@@ -1,5 +1,5 @@
 // IMPORT
-import { fetchProductById, fetchProducts } from "./api.js";
+import { fetchProducts } from "./api.js";
 import { dropdownFooter, footerYear } from "./footer.js";
 import { createProductCard } from "./products-card.js";
 
