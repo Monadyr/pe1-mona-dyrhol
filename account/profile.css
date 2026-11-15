@@ -1,0 +1,43 @@
+
+h1{
+  text-align: center;
+  font-size: clamp(24px 3vw, 40px);
+  font-family: var(--body_font);
+  font-weight: 600;
+  margin: 0;
+}
+h2{
+  font-family: var(--body_font);
+  margin: 0;
+}
+main{
+  position: relative;
+  display: grid;
+  justify-content: center;
+  gap: 64px;
+}
+main a{
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  border: solid 1px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: var(--button);
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: var(--body_font);
+  width: clamp(233px, 25vw, 250px);
+}
+main section{
+  justify-content: center;
+  text-align: center;
+}
+main button {
+  border: none;
+  background: inherit;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: var(--body_font);
+}

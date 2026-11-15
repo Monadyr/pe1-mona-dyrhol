@@ -1,0 +1,93 @@
+h1{
+  text-align: center;
+  font-size: clamp(24px 3vw, 40px);
+  font-family: var(--body_font);
+  font-weight: 600;
+}
+.form {
+  border: solid 1px;
+  padding: 40px;
+  display: grid;
+  grid-template-rows: 1fr;
+  gap: 2rem;
+  max-width: 700px;
+  margin: 0 auto 8rem;
+}
+
+.form label {
+  font-size: clamp(12px, 3vw, 16px);
+  font-weight: 600;
+  display: block;
+  padding-bottom: 4px;
+  margin-top: 1rem;
+  font-family: var(--body_font);
+}
+.form input {
+  border-radius: 8px;
+  border: solid 1px #565656;
+  padding: 8px 16px;
+  width: 100%;
+  font-family: var(--body_font);
+  height: 40px;
+}
+#repeat-psw {
+  display: block;
+  margin-top: 1rem;
+}
+
+.form-btn {
+  width: 100%;
+  background: var(--button);
+  padding: 8px 16px;
+  border: solid 1px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-family: var(--body_font);
+  font-size: 1rem;
+}
+
+.link-section{
+  font-family: var(--body_font);
+  text-align: center;
+}
+.link-section p {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.link-section a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  border: solid 1px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: var(--button);
+  font-weight: 700;
+  width: 100%;
+  font-size: 1rem;
+}
+
+@media(min-width: 700px){
+  .form-btn,
+  .link-section a,
+  .form input{
+    width: 250px;
+    height: 45px;
+  }
+  .form{
+    position: relative;
+    justify-content: center;
+  }
+
+  .container{
+    display: flex;
+    gap: 64px;
+  }
+
+  .form-btn,
+  .link-section {
+    place-self: center;
+    text-align: center;
+  }
+}
