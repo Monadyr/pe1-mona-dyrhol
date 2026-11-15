@@ -2,15 +2,16 @@
 import { fetchProducts } from "./api.js";
 import { dropdownFooter, footerYear } from "./footer.js";
 import { createProductCard } from "./products-card.js";
+import { profileIcon } from "./nav-bar.js";
 
 // DOM
-const menuBtn = document.querySelector('.menu')
-const productsContainer = document.querySelector('.products-container')
+const menuBtn = document.querySelector('.menu');
+const productsContainer = document.querySelector('.products-container');
 
 // FUNCTIONS
 
 menuBtn.addEventListener('click', ()=> {
-  const menuEl = document.querySelector('.menu-el')
+  const menuEl = document.querySelector('.menu-el');
   menuEl.classList.toggle('open');
 })
 
@@ -29,6 +30,7 @@ async function startApp() {
     const products = await fetchProducts();
     renderProduct(products);
     
+    profileIcon('./account')
     dropdownFooter()
     footerYear()
   }catch(error){

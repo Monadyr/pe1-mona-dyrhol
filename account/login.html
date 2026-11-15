@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="./form.css">
   <link rel="stylesheet" href="../css/nav-bar.css">
   <link rel="stylesheet" href="../css/footer.css">
-  <script type="module" src="../js/script.js"></script>
+  <script type="module" src="../js/login.js"></script>
 </head>
 <body>
   <!-- Navigation bar -->
@@ -44,7 +44,7 @@
 
       <div class="nav-bar">
 
-          <a href="./login.html" class="profile">
+          <a href="./login.html" class="profile" id="profile-link">
             <span class="screen_readers">
               Profile
             </span>
@@ -78,11 +78,11 @@
   <main>
     <h1>Login</h1>
 
-    <form class="form" action="">
+    <form class="form">
       <div class="container">
         <div>
           <label for="email">Email</label>
-          <input type="text" name="email" id="email" placeholder="Enter email" required>
+          <input type="email" name="email" id="email" placeholder="Enter email" required>
         </div>
         <div>
           <label for="psw">Password</label>
@@ -90,7 +90,9 @@
         </div>
       </div>
 
-      <button class="form-btn">Login</button>
+      <p class="error-msg" role="alert"></p>
+
+      <button class="form-btn" type="submit">Login</button>
 
       <div class="link-section">
         <p >Not a member?</p>
