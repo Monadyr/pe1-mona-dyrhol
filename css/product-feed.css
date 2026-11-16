@@ -1,0 +1,88 @@
+.heading {
+  font-size: clamp(32px, 5vw, 40px);
+  font-weight: 600;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(96px, 20vw, 128px);
+}
+/* Sections flexbox */
+.product-section,
+.category-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+/* Product section pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pagination__btn {
+  padding: 8px 12px;
+  font-size: 0.8rem;
+  color: var(--text-hover);
+  background-color: #fff;
+  border: 1px solid;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination__btn:hover {
+  background-color: var(--button-hover);
+}
+
+.pagination__btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination__numbers {
+  display: flex;
+  gap: 4px;
+}
+
+.pagination__number {
+  min-width: 32px;
+  height: 32px;
+  font-size: 0.8rem;
+  color: var(--text-hover);
+  background: #fff;
+  border: 1px solid;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination__number:hover {
+  background: #f8f9fa;
+}
+
+.pagination__number.active {
+  color: #fff;
+}
+
+/* Category section */
+.category-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.category-title{
+  font-size: clamp(24px, 2vw, 32px);
+  font-weight: 600;
+}
+.category-scroll{
+  position: relative;
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+}
+.category-scroll .product-link {
+  flex: 0 0 auto;
+}

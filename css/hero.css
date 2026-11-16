@@ -60,6 +60,7 @@ h2{
   border: none;
   background: inherit;
   font-size: clamp(38px, 5vw, 64px);
+  cursor: pointer;
 }
 
 .carousel-wrapper {
