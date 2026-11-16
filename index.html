@@ -9,6 +9,8 @@
   <script type="module" src="https://kit.fontawesome.com/8d67182890.js" crossorigin="anonymous"></script>
   <title>EME</title>
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/product-feed.css">
+  <link rel="stylesheet" href="css/hero.css">
   <link rel="stylesheet" href="css/products-card.css">
   <link rel="stylesheet" href="css/nav-bar.css">
   <link rel="stylesheet" href="css/footer.css">
@@ -78,7 +80,36 @@
 
 
   <main>
-    <div class="products-container"></div>
+    <!-- Hero section -->
+    <header class="hero-section">
+      <h1 class="hero-slogan">A little bit of everything, in one place.</h1>
+
+      <section class="feat-products">
+        <h2 class="heading">Trending now</h2>
+        <div class="carousel-wrapper">
+          <button class="carousel-btn carousel-btn--prev" type="button" aria-label="Previous slide">&#10094;</button>
+
+          <div class="product-carousel"></div>
+
+          <button class="carousel-btn carousel-btn--next" type="button" aria-label="Next slide">&#10095;</button>
+        </div>
+      </section>
+    </header>
+
+    <section class="product-section">
+      <h2 class="heading">Products</h2>
+      <div class="products-container"></div>
+
+      <nav class="pagination" aria-label="Pagination">
+        <button class="pagination__btn pagination-prev-btn" type="button" aria-label="Previous">&#10094;</button>
+        <div class="pagination__numbers page-numbers"></div>
+        <button class="pagination__btn pagination-next-btn" type="button" aria-label="Next">&#10095;</button>
+    </nav>
+    </section>
+
+    <section class="category-section">
+      <h2 class="category-heading heading">Shop by category</h2>
+    </section>
 
   </main>
 
