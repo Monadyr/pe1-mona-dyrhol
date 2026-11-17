@@ -4,12 +4,12 @@ const categorySection = document.querySelector('.category-section');
 const categoryHeading = document.querySelector('.category-heading');
 
 // Using tags from the API to create different categories
-const categories = [
+export const categories = [
     {title: 'Electronics', 'tags': ['electronics', 'watch', 'audio', 'storage', 'headphones']},
-    {title: 'Watches', 'tags': ['watch']},
     {title:'Beauty', 'tags': ['beauty', 'perfume', 'shampoo', 'skin care']},
-    {title:'Toys', 'tags': ['toy']},
     {title:'Fashion', 'tags': ['fashion', 'shoes', 'bags']},
+    {title: 'Watches', 'tags': ['watch', 'watches']},
+    {title:'Toys', 'tags': ['toy']},
   ]
 
 export function createCategories(products){
@@ -17,10 +17,13 @@ export function createCategories(products){
   categoryHeading.textContent = 'Shop by category';
 
   categorySection.appendChild(categoryHeading);
-  
+
   categories.forEach((category) => {
     const wrapper = document.createElement('div');
     wrapper.classList.add('category-wrapper');
+
+    const link = document.createElement('a');
+    link.href = `../category/index.html?category=${category.title}`;
 
     const title = document.createElement('h3');
     title.classList.add('category-title');
@@ -40,7 +43,8 @@ export function createCategories(products){
       categoryScroll.appendChild(productCard);
     })
 
-    wrapper.append(title, categoryScroll);
+    link.appendChild(title);
+    wrapper.append(link, categoryScroll);
 
     categorySection.appendChild(wrapper);
   })

@@ -1,12 +1,11 @@
-// IMPORT
-import { allProducts, fetchProducts } from "./api.js";
+// -- IMPORT -- 
+import { fetchProducts } from "./api.js";
 import { dropdownFooter, footerYear } from "./footer.js";
 import { createProductCard } from "./products-card.js";
-import { profileIcon } from "./nav-bar.js";
+import { navLinks } from "./nav-bar.js";
 import { createCategories } from "./categories.js";
 
-// DOM
-const menuBtn = document.querySelector('.menu');
+// -- DOM --
 const productsContainer = document.querySelector('.products-container');
 const productCarousel = document.querySelector('.product-carousel');
 const prevBtn = document.querySelector('.carousel-btn--prev');
@@ -14,16 +13,33 @@ const nextBtn = document.querySelector('.carousel-btn--next');
 const paginationNextBtn = document.querySelector('.pagination-next-btn');
 const paginationPrevBtn = document.querySelector('.pagination-prev-btn');
 
-// EVENT LISTENER
-menuBtn.addEventListener('click', ()=> {
-  const menuEl = document.querySelector('.menu-el');
-  menuEl.classList.toggle('open');
-})
+// -- STATE --
+    // Carousel section
+let currentIndex = 0;
+    // Product section 
+let currentPage = 1
+const productsOnPage = 12;
+let activeProducts = [];
 
-// FUNCTIONS
+// -- EVENT LISTENER --
+    // Previous and Next button for product section
+ paginationPrevBtn.addEventListener('click', ()=> {
+    if(currentPage > 1 ){
+      updatePage(currentPage - 1, activeProducts);
+    }
+  });
+  paginationNextBtn.addEventListener('click', ()=> {
+    const totalPages = Math.ceil(activeProducts.length / productsOnPage);
 
-//HERO
-// Carousel that shows 3 highest rated products.
+  if (currentPage < totalPages) {
+    updatePage(currentPage + 1, activeProducts);
+  }
+  })
+
+// -- FUNCTIONS --
+
+  //HERO
+    // Carousel that shows 3 highest rated products.
 function renderProductCarousel(products){
   const featProducts = [...products]
     .sort((a,b)=> b.rating - a.rating)
@@ -35,8 +51,7 @@ function renderProductCarousel(products){
   })
 }
 
-// Carousel slides
-let currentIndex = 0;
+    // Carousel slides
 function goToSlide(index){
   const cards = productCarousel.children;
 
@@ -56,12 +71,8 @@ nextBtn.addEventListener('click', ()=>{
   goToSlide(currentIndex + 1 )
 })
 
-// PRODUCTS SECTION
-// Render products in product section and pagination
-let currentPage = 1
-const productsOnPage = 12;
-let activeProducts = [];
-
+  // PRODUCTS SECTION
+    // Render products in product section and pagination
 function renderProduct(products){
   activeProducts = products;
 
@@ -104,29 +115,16 @@ function createPageNumbers(products){
     paginationNextBtn.disabled = currentPage === totalPages;
   }
 }
-// Previous and Next button
- paginationPrevBtn.addEventListener('click', ()=> {
-    if(currentPage > 1 ){
-      updatePage(currentPage - 1, activeProducts);
-    }
-  });
-  paginationNextBtn.addEventListener('click', ()=> {
-    const totalPages = Math.ceil(activeProducts.length / productsOnPage);
-
-  if (currentPage < totalPages) {
-    updatePage(currentPage + 1, activeProducts);
-  }
-  })
-// Update pagination
+    // Update pagination
 function updatePage(page, products) {
   currentPage = page;
   renderProduct(products);
 }
 
-// CATEGORY SECTION
-  //imported from categories.js
+  // CATEGORY SECTION
+    //imported from categories.js
 
-// CALL
+// -- CALL --
 async function startApp() {
   try{
     const products = await fetchProducts();
@@ -134,7 +132,8 @@ async function startApp() {
     renderProduct(products); //product section
     createCategories(products) //category section
 
-    profileIcon('./account')
+    navLinks('./account', './category') //navigation bar
+
     dropdownFooter() //footer
     footerYear()//footer year
   }catch(error){

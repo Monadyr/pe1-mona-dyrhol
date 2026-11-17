@@ -1,7 +1,3 @@
-main {
-  width: 100%;
-  max-width: 1200px;
-}
 .hero-section {
   background-image: url('../assets/hero-mobile.jpg');
   background-size: cover;
@@ -45,9 +41,6 @@ main {
 }
 
 /* -- HERO CAROUSEL --*/
-h2{
-  text-align: center;
-}
 .feat-products{
   position: relative;
   display: flex;

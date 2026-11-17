@@ -2,6 +2,21 @@
   margin: 0;
 }
 /*-- PRODUCT CONTAINER --*/
+.heading {
+  font-size: clamp(32px, 5vw, 40px);
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Sections flexbox */
+.product-section,
+.category-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
 .products-container{
   position: relative;
   display: grid;
@@ -9,7 +24,6 @@
   max-width: 1200px;
   column-gap: clamp(8px, 2vw, 16px);
   row-gap: 16px;
-  margin: 0 auto;
   justify-content: center;
 }
 /*-- PRODUCT CARD--DEFAULT --*/

@@ -1,7 +1,4 @@
-.heading {
-  font-size: clamp(32px, 5vw, 40px);
-  font-weight: 600;
-}
+
 main {
   display: flex;
   flex-direction: column;
