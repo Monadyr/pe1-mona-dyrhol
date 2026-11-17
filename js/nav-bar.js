@@ -1,13 +1,15 @@
 import { categories } from "./categories.js";
+import { fetchProducts } from "./api.js";
+import { createProductCard } from "./products-card.js";
 
 const menuBtn = document.querySelector('.menu');
 
 // EVENT LISTENER
 function hamburgerMenu(){
-menuBtn.addEventListener('click', ()=> {
-  const menuEl = document.querySelector('.menu-el');
-  menuEl.classList.toggle('open');
-})
+  menuBtn.addEventListener('click', ()=> {
+    const menuEl = document.querySelector('.menu-el');
+    menuEl.classList.toggle('open');
+  })
 }
 // If the user is logged in, the profile icon will send the user to profile page.
 // if user is not logged in, the icon will send to login page.
@@ -29,7 +31,7 @@ function redirectIfLoggedIn(){
     window.location.replace('./profile.html');
   }
 }
-
+// Navigation category links
 function categoryLinks(categoryPath){
   const navLinks = document.querySelector('.nav-links');
   const navLink = document.querySelector('.nav-link')
@@ -49,12 +51,44 @@ function categoryLinks(categoryPath){
     navLinks.appendChild(li)
   })
 }
+// Search function with result displayed in a container
+async function searchBar (){
+  const searchInput = document.querySelector('.search input');
+  const searchResult = document.querySelector('.search-result');
 
+  if(!searchInput || !searchResult) return;
+
+  const products = await fetchProducts()
+
+  searchInput.addEventListener('input', () =>{
+    const searchValue = searchInput.value.trim().toLowerCase();
+    console.log(searchValue)
+
+    searchResult.innerHTML = "";
+
+    if(!searchValue) return;
+
+    const matchingProducts = products.filter((product)=>
+    product.title.toLowerCase().includes(searchValue)||
+    product.tags.some((tag) =>
+      tag.toLowerCase().includes(searchValue))
+    )
+    matchingProducts.slice(0,4).forEach((product) => {
+      const productCard = createProductCard(product);
+      productCard.classList.add('search-products')
+      searchResult.appendChild(productCard)
+    })
+
+    if (matchingProducts.length === 0) {
+      searchResult.textContent = 'Sorry, no products were found';
+    }
+  })
+}
 
 export function navLinks(linkPath, categoryPath){
   profileIcon(linkPath)
   redirectIfLoggedIn(linkPath)
   categoryLinks(categoryPath)
   hamburgerMenu()
-
+  searchBar()
 }

@@ -18,7 +18,7 @@ export function createCategories(products){
 
   categorySection.appendChild(categoryHeading);
 
-  categories.forEach((category) => {
+  categories.slice(0,3).forEach((category) => {
     const wrapper = document.createElement('div');
     wrapper.classList.add('category-wrapper');
 

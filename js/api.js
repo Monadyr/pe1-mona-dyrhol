@@ -11,7 +11,6 @@ export async function fetchProducts() {
 
     const result = await response.json();
     allProducts = result.data;
-    console.log(allProducts)
 
     return allProducts
 }

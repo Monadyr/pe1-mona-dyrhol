@@ -25,6 +25,7 @@
 }
 
 .search{
+  position: relative;
   width: 100%;
   border-top: solid 1px #000;
   border-bottom: solid 1px #000;
@@ -42,6 +43,35 @@
   padding: 8px 16px 8px 48px;
   font-family: inherit;
 }
+
+/* Search product link */
+.search-products{
+ width: 150px;
+ aspect-ratio: 150 / 270;
+ height: 100%;
+}
+.search-products h3{
+  font-size: 16px;
+}
+.search-products p{
+  font-size: 12px;
+}
+
+.search-result{
+  position: absolute;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  background-color: #fff;
+  padding: 2rem 0;
+  width: 100%;
+  justify-content: center;
+  z-index: 100;
+}
+.search-result:empty {
+  display: none;
+}
+
 
 .cart{
   position: relative;
@@ -79,6 +109,7 @@
   left: -600px;
   background: #fff;
   transition: left 0.5s ease;
+  z-index: 99;
 }
 .menu-el.open{
   left: 0;
@@ -88,7 +119,7 @@
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 1rem;
 }
 .menu-el li {
   font-size: 1rem;
