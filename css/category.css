@@ -1,0 +1,26 @@
+/* h1 and products are styled in product-card.css */
+
+/* SORT CHECKBOXES */
+.sort-container{
+  position: relative;
+  display: flex;
+  gap: clamp(8px, 2vw, 24px);
+  justify-content: center;
+}
+.checkbox-label {
+  border-radius: 8px;
+  border: solid 1px transparent;
+  background: #fff;
+  cursor: pointer;
+  padding: 6px;
+}
+.checkbox-label:hover{
+  border-color: var(--button_hover);
+}
+.checkbox-label:has(.checkbox-input:checked){
+  background: var(--button_hover);
+}
+.checkbox-input{
+  position: absolute;
+  opacity: 0;
+}

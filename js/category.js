@@ -7,6 +7,42 @@ import { dropdownFooter, footerYear } from "./footer.js";
 const heading = document.querySelector('.heading');
 const productsContainer = document.querySelector('.products-container');
 
+const highRating = document.getElementById('highRating');
+const bestPrice = document.getElementById('bestPrice');
+const isOnSale = document.getElementById('isOnSale');
+
+// Checkboxes that sorts the products in at the category page.
+function sortCheckbox(products){
+  const sortedProducts = [...products];
+
+  sortedProducts.sort((a,b) => {
+     if (isOnSale.checked) {
+      const aSale = a.discountedPrice < a.price;
+      const bSale = b.discountedPrice < b.price;
+      if (aSale !== bSale) {
+        return bSale - aSale;
+      }
+    }
+
+    if (highRating.checked) {
+      const rating = b.rating - a.rating;
+
+      if (rating !== 0) {
+        return rating;
+      }
+    }
+
+    if (bestPrice.checked) {
+      return a.discountedPrice - b.discountedPrice;
+    }
+
+    return 0;
+  });
+  
+  return sortedProducts;
+}
+
+
 
 function renderCategory(products){
   const params = new URLSearchParams(window.location.search);
@@ -28,10 +64,13 @@ function renderCategory(products){
     );
     })
 
-  categoryProducts.forEach((product) => {
+  const sortedProducts = sortCheckbox(categoryProducts);
+
+  sortedProducts.forEach((product) => {
     const productCard = createProductCard(product);
     productsContainer.appendChild(productCard);
   })
+
 }
 
 
@@ -39,7 +78,11 @@ function renderCategory(products){
 async function startApp() {
   try{
     const products = await fetchProducts();
-    renderCategory(products)
+    renderCategory(products);
+
+    [highRating, bestPrice, isOnSale].forEach((checkbox) => {
+      checkbox.addEventListener('change', () => renderCategory(products));
+    });
 
     navLinks('../account', '.')
     dropdownFooter() //footer
