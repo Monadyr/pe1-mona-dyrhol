@@ -1,4 +1,4 @@
-import { navLinks } from "./nav-bar.js";
+import { navLinks, redirectIfLoggedIn } from "./nav-bar.js";
 
 const loginForm = document.querySelector('.form');
 const errorMsg = document.querySelector('.error-msg');
@@ -49,4 +49,5 @@ async function logIn(event) {
 
 loginForm.addEventListener('submit', logIn)
 
+redirectIfLoggedIn()
 navLinks('.', '../category')

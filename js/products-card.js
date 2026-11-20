@@ -11,7 +11,7 @@ export function createProductCard(product, type = 'default') {
   const infoContainer = document.createElement('div');
   infoContainer.classList.add('info-container');
 
-    const title = document.createElement('h3');
+    const title = document.createElement(type === 'detail' ? 'h1' : 'h3');
     title.textContent = product.title;
 
     const description = document.createElement('p');
@@ -56,6 +56,15 @@ export function createProductCard(product, type = 'default') {
 // Detailed card for product detail page
   if (type === 'detail') {
     //Container for price and rating
+    const tagsContainer = document.createElement('div');
+    tagsContainer.classList.add('tags-container');
+
+    product.tags.forEach((tag)=>{
+      const tags = document.createElement('span');
+      tags.textContent = tag;
+      tagsContainer.appendChild(tags)
+    })
+
     const ratingPriceDetails = document.createElement('div');
     ratingPriceDetails.classList.add('rating-price-details')
 
@@ -78,7 +87,7 @@ export function createProductCard(product, type = 'default') {
 
     ratingPriceDetails.append(priceContainer, ratingContainer)
 
-    infoContainer.append(ratingPriceDetails, description);
+    infoContainer.append(ratingPriceDetails, description, tagsContainer);
   }
 
 // Product card for cart state

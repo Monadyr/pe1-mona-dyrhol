@@ -1,0 +1,109 @@
+/* Product */
+.product-card--detail {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: clamp(34px, 30vw, 100px);
+  max-width: 1200px;
+  justify-content: center;
+}
+.product-card--detail img {
+  max-height: 500px;
+  width: auto;
+}
+.product-card--detail .info-container{
+  display: grid;
+  grid-template-rows: auto;
+  gap: 32px;
+  max-width: 500px;
+  align-content: center;
+}
+.product-card--detail .info-container h1 {
+  text-align: center;
+  font-size: clamp(24px, 3vw, 32px);
+}
+.product-card--detail .rating-price-details {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.product-card--detail .price-info{
+  flex-direction: column;
+  gap: 0;
+}
+.price-title,
+.rating-title {
+  font-weight: 600;
+}
+.tags-container{
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tags-container span{
+  position: relative;
+  width: fit-content;
+  padding: 2px 8px;
+  border-radius: 8px;
+  border: solid 1px var(--text_hover);
+  color: var(--text_hover);
+  font-weight: 500;
+  font-size: 16px;
+}
+/* Add to cart and Share */
+.product-action{
+  display: flex;
+  position: relative;
+  gap: 64px;
+  align-items: center;
+  justify-content: end;
+  margin: 4rem;
+}
+.add-cart-btn {
+  padding: 8px 16px;
+  width: 233px;
+  border: solid 1px #000;
+  border-radius: 8px;
+  background-color: var(--button);
+  font-size: 1rem;
+  font-weight: 700;
+}
+.share-btn {
+  border: none;
+  background-color: transparent;
+}
+.share-btn svg {
+  width: clamp(24px, 4vw, 40px);
+  height: 100%;
+}
+.copy-message{
+  position: absolute;
+  bottom: -40px;
+  right: -30px;
+}
+/* Reviews */
+.reviews-container {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: clamp(16px, 2vw, 24px);
+}
+.reviews-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(16px, 2vw, 24px);
+}
+.review-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: clamp(291px, 30vw, 320px);
+  border: solid 1px #AEAEAE;
+  padding: 6px 8px;
+  justify-content: start;
+}
+.review-card .rating-info{
+  justify-content: start;
+}

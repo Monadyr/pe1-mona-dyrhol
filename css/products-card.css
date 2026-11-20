@@ -38,7 +38,7 @@
   background-color: #fff;
   height: 100%;
 }
-.product-card > img {
+.product-card--default > img {
   aspect-ratio: 288 / 349;
   width: 100%;
   object-fit: cover;

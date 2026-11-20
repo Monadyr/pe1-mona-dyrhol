@@ -1,4 +1,4 @@
-import { profileIcon, navLinks } from "./nav-bar.js";
+import { profileIcon, navLinks } from "../js/nav-bar.js";
 
 const accessToken = sessionStorage.getItem('accessToken');
 
@@ -27,6 +27,7 @@ if(!accessToken){
     window.location.replace('./login.html');
 });
 
-profileIcon('.');
+profileIcon('../');
 }
+
 navLinks('.', '../category')

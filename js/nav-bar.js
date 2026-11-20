@@ -13,7 +13,7 @@ function hamburgerMenu(){
 }
 // If the user is logged in, the profile icon will send the user to profile page.
 // if user is not logged in, the icon will send to login page.
-function profileIcon(linkPath){
+export function profileIcon(linkPath){
   const profileLink = document.getElementById('profile-link');
   const accessToken = sessionStorage.getItem('accessToken')
 
@@ -26,7 +26,7 @@ function profileIcon(linkPath){
   }
 }
 // Redirect user to profile page if logged in
-function redirectIfLoggedIn(){
+export function redirectIfLoggedIn(){
   if(sessionStorage.getItem('accessToken')){
     window.location.replace('./profile.html');
   }
@@ -87,7 +87,6 @@ async function searchBar (){
 
 export function navLinks(linkPath, categoryPath){
   profileIcon(linkPath)
-  redirectIfLoggedIn(linkPath)
   categoryLinks(categoryPath)
   hamburgerMenu()
   searchBar()
