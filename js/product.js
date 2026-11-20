@@ -32,6 +32,11 @@ function showAddCartBtn(){
 
   if(isLoggedIn){
     addCartBtn.hidden = false
+  }else{
+    const productAction = document.querySelector('.product-action')
+    const infoText = document.createElement('span');
+    infoText.textContent = 'Log in to buy product';
+    productAction.prepend(infoText)
   }
 }
 
