@@ -1,3 +1,8 @@
+/* Remove global styling width, and add it to the pages sections */
+main:has(.hero-section) {
+  width: 100%;
+  max-width: 1400px;
+}
 
 main {
   display: flex;
@@ -11,6 +16,8 @@ main {
   display: flex;
   flex-direction: column;
   gap: 64px;
+  width: clamp(290px, 92%, 1200px); 
+  margin: 0 auto;
 }
 
 /* Product section pagination */
@@ -30,9 +37,9 @@ main {
   border-radius: 8px;
   cursor: pointer;
 }
-
+.pagination__number:hover,
 .pagination__btn:hover {
-  background-color: var(--button-hover);
+  background-color: var(--button);
 }
 
 .pagination__btn:disabled {
@@ -49,19 +56,15 @@ main {
   min-width: 32px;
   height: 32px;
   font-size: 0.8rem;
-  color: var(--text-hover);
+  color: #000;
   background: #fff;
   border: 1px solid;
   border-radius: 8px;
   cursor: pointer;
 }
 
-.pagination__number:hover {
-  background: #f8f9fa;
-}
-
 .pagination__number.active {
-  color: #fff;
+  background: var(--button_hover);
 }
 
 /* Category section */

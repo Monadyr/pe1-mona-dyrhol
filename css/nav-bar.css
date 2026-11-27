@@ -78,10 +78,11 @@
 }
 #cartCount{
   font-size: 12px;
+  font-weight: 600;
   color: var(--text_hover);
   position: absolute;
   right: 4px;
-  bottom: 18px;
+  bottom: 20px;
 }
 .profile{
   position: relative;
@@ -128,8 +129,9 @@
 .menu-el li:hover {
   color: var(--text_hover);
 }
-.menu-el li:active {
+.menu-el li .active {
   text-decoration: underline var(--text_hover);
+  padding-bottom: 3px;
 }
 
 @media(min-width:950px) {

@@ -35,11 +35,12 @@ export function redirectIfLoggedIn(){
 // Navigation category links
 function categoryLinks(categoryPath){
   const navLinks = document.querySelector('.nav-links');
-  const navLink = document.querySelector('.nav-link')
 
   if(!navLinks) return;
 
   navLinks.innerHTML = "";
+
+  const activeCategory = new URLSearchParams(window.location.search).get('category');
 
   categories.forEach((category) => {
     const li = document.createElement('li');
@@ -47,6 +48,10 @@ function categoryLinks(categoryPath){
     const link = document.createElement('a');
     link.textContent = category.title
     link.href = `${categoryPath}/index.html?category=${category.title}`;
+
+    if(activeCategory === category.title) {
+      link.classList.add('active');
+    }
 
     li.append(link)
     navLinks.appendChild(li)
@@ -84,6 +89,12 @@ async function searchBar (){
       searchResult.textContent = 'Sorry, no products were found';
     }
   })
+    // Close search when clicking outside
+  document.addEventListener("click", (event) => {
+    if (!searchInput.closest('.search').contains(event.target)) {
+      searchResult.innerHTML = "";
+    }
+  });
 }
 
 export function navLinks(linkPath, categoryPath){

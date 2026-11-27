@@ -1,5 +1,7 @@
 /* h1 and products are styled in product-card.css */
-
+h1{
+  margin-top: 64px;
+}
 /* SORT CHECKBOXES */
 .sort-container{
   position: relative;

@@ -68,10 +68,12 @@
   background-color: var(--button);
   font-size: 1rem;
   font-weight: 700;
+  cursor: pointer;
 }
 .share-btn {
   border: none;
   background-color: transparent;
+  cursor: pointer;
 }
 .share-btn svg {
   width: clamp(24px, 4vw, 40px);

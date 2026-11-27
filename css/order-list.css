@@ -46,7 +46,8 @@
   flex-direction: row;
   height: fit-content;
 }
-.info-container{
+.product-card--cart .info-container,
+.product-card--checkout .info-container{
   display: grid;
   grid-template-columns: 1fr auto auto;
   align-items: center;
@@ -54,14 +55,16 @@
   flex: 1;
   margin-right: clamp(3px, 2vw, 16px);
 }
-.info-container h3{
+.product-card--checkout .info-container h3,
+.product-card--cart .info-container h3{
   text-align: start;
   justify-self: start;
   align-self: center;
   margin-left: 1rem;
   font-size: 1rem;
 }
-.price-info {
+.product-card--checkout .price-info,
+.product-card--cart .price-info {
   display: flex;
   flex-direction: column;
 }

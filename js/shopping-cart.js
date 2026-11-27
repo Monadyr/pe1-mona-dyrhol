@@ -88,7 +88,10 @@ export function clearCart() {
   cart = [];
   localStorage.removeItem('cart');
   displayCartQuantity();
-  calculatePrice();
+
+  if (document.getElementById('total')) {
+    calculatePrice();
+  }
 }
 
 // Calculate total price

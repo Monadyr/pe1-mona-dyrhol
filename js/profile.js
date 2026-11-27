@@ -1,5 +1,6 @@
 import { profileIcon, navLinks } from "../js/nav-bar.js";
 import { createProductCard } from "./products-card.js";
+import { clearCart } from "./shopping-cart.js";
 
 const accessToken = sessionStorage.getItem('accessToken');
 const productList = document.querySelector('.product-list');
@@ -23,6 +24,7 @@ if(!accessToken){
 
   // Logout btn and direct to login.html
   logOutBtn.addEventListener('click', () => {
+    clearCart();
     sessionStorage.removeItem('accessToken');
     sessionStorage.removeItem('userEmail');
     sessionStorage.removeItem('userName');

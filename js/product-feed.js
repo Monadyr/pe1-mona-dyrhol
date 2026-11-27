@@ -45,25 +45,48 @@ function renderProductCarousel(products){
     .sort((a,b)=> b.rating - a.rating)
     .slice(0,3);
 
-  featProducts.forEach((product) =>{
+  productCarousel.innerHTML = '';
+
+  const carouselProducts = [ ...featProducts, ...featProducts, ...featProducts];
+
+  carouselProducts.forEach((product, index) => {
     const productCard = createProductCard(product);
+
+    if(index < 3 || index >= 6){
+      productCard.setAttribute('aria-hidden', 'true');
+      productCard.inert = true;
+    }
+
     productCarousel.appendChild(productCard);
-  })
+  });
+
+  currentIndex = 3;
+  goToSlide(currentIndex, 'instant')
 }
 
     // Carousel slides
-function goToSlide(index){
+function goToSlide(index, behavior = 'smooth'){
   const cards = productCarousel.children;
 
-  if (!cards.length) return;
+  if (index < 0 || index >= cards.length) return;
 
-  currentIndex = (index + cards.length) % cards.length;
+  currentIndex = index;
 
   productCarousel.scrollTo({
     left: cards[currentIndex].offsetLeft - cards[0].offsetLeft,
-    behavior: 'smooth'
+    behavior
   });
 }
+  window.addEventListener("resize", () => {
+    goToSlide(currentIndex, "instant");
+  });
+productCarousel.addEventListener('scrollend', () => {
+  if(currentIndex >= 6){
+    goToSlide(currentIndex - 3, 'instant');
+  }else if(currentIndex < 3){
+    goToSlide(currentIndex + 3, 'instant');
+  }
+})
 prevBtn.addEventListener('click', ()=>{
   goToSlide(currentIndex - 1 )
 })

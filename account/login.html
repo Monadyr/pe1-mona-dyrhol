@@ -6,10 +6,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-  <script type="module" src="https://kit.fontawesome.com/8d67182890.js" crossorigin="anonymous"></script>
   <title>EME | Login</title>
   <link rel="stylesheet" href="../css/styles.css">
-  <link rel="stylesheet" href="./login.css">
   <link rel="stylesheet" href="./form.css">
   <link rel="stylesheet" href="../css/nav-bar.css">
   <link rel="stylesheet" href="../css/footer.css">
@@ -67,7 +65,7 @@
 
       </div>
       <search class="search">
-        <input type="search" aria-label="search products" placeholder="Search product..">
+        <input type="search" id="productSearch" name="productSearch" aria-label="search products" placeholder="Search product..">
         <div class="search-result"></div>
       </search>
     </nav>
@@ -80,7 +78,7 @@
       <div class="container">
         <div>
           <label for="email">Email</label>
-          <input type="email" name="email" id="email" placeholder="Enter email" required>
+          <input type="email" name="email" id="email" autocomplete="email" placeholder="Enter email" required>
         </div>
         <div>
           <label for="psw">Password</label>
@@ -112,10 +110,10 @@
         <div class="dropdown-el">
           <button class="dropdown-btn">Payment</button>
           <ul class="dropdown-body list-el">
-            <li><i aria-label="Google pay" class="fa-brands fa-google-pay"></i></li>
-            <li><i aria-label="Apple pay" class="fa-brands fa-apple-pay"></i></li>
-            <li><i aria-label="Invoice" class="fa-solid fa-file-invoice"></i></li>
-            <li><i aria-label="Credit card" class="fa-regular fa-credit-card"></i></li>
+            <li>Google Pay</li>
+            <li>Apple Pay</li>
+            <li>Invoice</li>
+            <li>Credit Card</li>
           </ul>
         </div>
         <div class="dropdown-el">
