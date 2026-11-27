@@ -2,8 +2,9 @@ import { fetchProductById } from "./api.js";
 import { createProductCard } from "./products-card.js";
 import { navLinks } from "./nav-bar.js";
 import { dropdownFooter, footerYear } from "./footer.js";
+import { addToCart } from "./shopping-cart.js";
 
-// -- STATE --
+// -- DOM --
 const productDetail = document.querySelector('.product-detail');
 const reviewsWrapper = document.querySelector('.reviews-wrapper');
 const addCartBtn = document.querySelector('.add-cart-btn');
@@ -26,7 +27,7 @@ function renderProduct(product){
   productDetail.appendChild(productCard);
 }
 
-// Show add to cart button
+// Show add to cart button when logged in
 function showAddCartBtn(){
   const isLoggedIn = sessionStorage.getItem('accessToken');
 
@@ -38,6 +39,20 @@ function showAddCartBtn(){
     infoText.textContent = 'Log in to buy product';
     productAction.prepend(infoText)
   }
+}
+// Add a click listener for add to cart button
+function setupAddToCart(product) {
+addCartBtn.addEventListener('click', () => {
+  addToCart(product);
+
+  addCartBtn.classList.add('clicked-btn');
+  addCartBtn.textContent = 'Added to cart';
+
+  setTimeout(() => {
+    addCartBtn.classList.remove('clicked-btn');
+    addCartBtn.textContent = 'Add to cart';
+  }, 2000);
+});
 }
 
 // Share function
@@ -118,6 +133,7 @@ async function startApp() {
     renderProduct(product)
     renderReviews(product)
     showAddCartBtn()
+    setupAddToCart(product)
     shareProduct(product)
 
     navLinks('../account', '../category') //navigation bar

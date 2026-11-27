@@ -1,3 +1,7 @@
+main:has(.hero-section) {
+  width: 100%;
+  max-width: 1400px;
+}
 .hero-section {
   background-image: url('../assets/hero-mobile.jpg');
   background-size: cover;

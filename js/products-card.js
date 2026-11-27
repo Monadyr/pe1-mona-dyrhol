@@ -51,7 +51,12 @@ export function createProductCard(product, type = 'default') {
   }
 
   ratingInfo.append(rating, ratingStar)
-  infoContainer.append(title, ratingInfo, priceInfo);
+
+  if (type === 'detail' || type === 'default') {
+  infoContainer.appendChild(ratingInfo);
+  }
+
+  infoContainer.append(title, priceInfo);
 
 // Detailed card for product detail page
   if (type === 'detail') {
@@ -90,8 +95,55 @@ export function createProductCard(product, type = 'default') {
     infoContainer.append(ratingPriceDetails, description, tagsContainer);
   }
 
-// Product card for cart state
+// Product card for shooping cart 
+  if(type === 'cart'){
+    const link = document.createElement('a');
+    link.href = `/product/index.html?id=${product.id}`;
+    link.classList.add('product-link-cart');
 
+    const quantityWrapper = document.createElement('div');
+    quantityWrapper.classList.add('quantity-wrapper');
+
+    const quantityArrows = document.createElement('div');
+    quantityArrows.classList.add('quantity-arrows');
+
+    const addQuantity = document.createElement('button');
+    addQuantity.type = 'button';
+    addQuantity.innerHTML = `<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M6.24506 5.6205L3.85114 8.01441L3.12256 7.28583L6.24506 4.16333L9.36756 7.28583L8.63897 8.01441L6.24506 5.6205Z" fill="#1D1B20"/>
+    </svg>`;
+    addQuantity.classList.add('add-quantity');
+
+    const removeQuantity = document.createElement('button');
+    removeQuantity.type = 'button';
+    removeQuantity.innerHTML = `<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M6.24518 6.8695L8.63909 4.47558L9.36768 5.20417L6.24518 8.32667L3.12268 5.20417L3.85126 4.47558L6.24518 6.8695Z" fill="#1D1B20"/>
+    </svg>`;
+    removeQuantity.classList.add('remove-quantity');
+
+    const quantity = document.createElement('span');
+    quantity.classList.add('quantity');
+    quantity.textContent = product.quantity;
+
+    quantityArrows.append(addQuantity, removeQuantity);
+    quantityWrapper.append(quantity, quantityArrows);
+
+    link.appendChild(img);
+    infoContainer.appendChild(quantityWrapper);
+
+    productCard.append(link, infoContainer);
+
+    return productCard;
+  }
+
+  // Product card for checkout
+  if( type === 'checkout'){
+    const quantity = document.createElement('span');
+    quantity.classList.add('quantity');
+    quantity.textContent = product.quantity;
+
+    infoContainer.appendChild(quantity);
+  } 
 
   productCard.append(img, infoContainer);
 

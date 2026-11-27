@@ -1,0 +1,167 @@
+h1{
+  text-align: center;
+  font-size: clamp(24px, 3vw, 40px);
+  font-family: var(--body_font);
+  font-weight: 700;
+  margin: clamp(32px, 8vw, 64px) 0;
+}
+h2{
+  font-size: 24px;
+  font-weight: 500;
+}
+/* Action buttons */
+.purchase-btn,
+.back-cart-btn{
+  padding: 8px 16px;
+  font-size: clamp(16px,3vw,20px);
+  font-weight: 700;
+  font-family: var(--body_font);
+  border-radius: 8px;
+  border: solid 1px;
+  background-color: var(--button);
+  margin: 2rem 0;
+}
+.purchase-btn:hover,
+.back-cart-btn:hover{
+  background-color: var(--button_hover);
+}
+.checkout-actions{
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+/* Payment radio input */
+#paymentInfo > label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+input[type="radio"] {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border: 1px solid black;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+input[type="radio"]:hover{
+  background-color: var(--button_hover);
+} 
+
+input[type="radio"]:checked {
+  background-color: var(--button_hover);
+  background-image: url("../assets/checkmark.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+/* Shipping and payment form */
+#checkoutForm{
+  position: relative;
+  display: grid;
+  gap: 64px;
+  margin-top: 64px;
+}
+legend{
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+#shippingInfo,
+#paymentInfo{
+  border: none;
+  display: grid;
+  width: fit-content;
+  font-size: 16px;
+  gap: 1rem;
+  padding: 0;
+  max-width: 422px;
+}
+#cardInfo label{
+  margin-top: 1rem;
+}
+#shippingInfo div,
+.security-wrapper {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3vw;
+}
+#shippingInfo label,
+#cardInfo label {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+#shippingInfo label input,
+#shippingInfo select,
+#typeCountry,
+#cardInfo label input{
+  border-radius: 8px;
+  border: solid 1px #565656;
+  padding: 8px 16px;
+  font-size: clamp(12px,4vw,16px);
+  font-family: var(--body_font);
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+#shippingInfo select {
+  padding-right: 1rem;
+}
+#credit-card{
+  height: fit-content;
+  align-self: start;
+}
+#zip, #cvv{
+  width: fit-content;
+}
+
+/* Desktop main layout */
+@media (min-width: 950px) {
+main {
+    display: grid;
+    justify-content: center;
+    column-gap: 64px;
+    row-gap: 64px;
+    align-items: start;
+  }
+
+  h1 {
+    grid-column: 1 / 5;
+    margin: clamp(32px, 8vw, 64px) 0 0 0;
+  }
+
+  .shopping-cart-container {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+    justify-content: start;
+  }
+
+  .summary {
+    grid-column: 1;
+    grid-row: 3;
+    margin-top: 0;
+  }
+
+  .checkout-actions {
+    grid-column: 1;
+    grid-row: 4;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  #checkoutForm {
+    grid-column: 2;
+    grid-row: 2 / 5;
+    width: 100%;
+    margin-top: 0;
+  }
+}

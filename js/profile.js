@@ -1,6 +1,9 @@
 import { profileIcon, navLinks } from "../js/nav-bar.js";
+import { createProductCard } from "./products-card.js";
 
 const accessToken = sessionStorage.getItem('accessToken');
+const productList = document.querySelector('.product-list');
+
 
 // Check it user is logged in
 if(!accessToken){
@@ -30,4 +33,38 @@ if(!accessToken){
 profileIcon('../');
 }
 
+function readOrders(){
+  const userEmail = sessionStorage.getItem('userEmail');
+
+  if (!userEmail) return [];
+
+  const orders = localStorage.getItem(`orders_${userEmail}`);
+
+  return JSON.parse(orders) || [];
+}
+
+function renderOrders(){
+  const orders = readOrders();
+
+  productList.innerHTML = "";
+
+  if(!orders) return;
+
+  orders.forEach((order) => {
+    const orderWrapper = document.createElement('div');
+    orderWrapper.classList.add('order-wrapper')
+    const orderDate = document.createElement('span');
+    orderDate.textContent = new Date(order.date).toLocaleString('nb-NO');
+    
+    orderWrapper.appendChild(orderDate)
+
+    order.products.forEach((product) => {
+      const productCard = createProductCard(product, 'checkout');
+      orderWrapper.appendChild(productCard);
+    });
+    productList.appendChild(orderWrapper);
+  });
+}
+
+renderOrders()
 navLinks('.', '../category')

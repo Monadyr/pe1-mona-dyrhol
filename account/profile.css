@@ -1,14 +1,20 @@
 
 h1{
   text-align: center;
-  font-size: clamp(24px 3vw, 40px);
+  font-size: clamp(24px, 3vw, 40px);
   font-family: var(--body_font);
   font-weight: 600;
-  margin: 0;
+  margin: clamp(32px, 8vw, 64px) 0 0 0;
 }
 h2{
   font-family: var(--body_font);
-  margin: 0;
+  margin: 0 0 32px 0;
+  font-weight: 700;
+  font-size: clamp(16px, 2vw, 24px);
+}
+.profile-name{
+  text-align: center;
+  font-size: clamp(16px, 2vw, 20px);
 }
 main{
   position: relative;
@@ -16,10 +22,8 @@ main{
   justify-content: center;
   gap: 64px;
 }
-main a{
-  display: block;
+.browse-btn{
   text-align: center;
-  text-decoration: none;
   color: black;
   border: solid 1px;
   padding: 8px 16px;
@@ -29,6 +33,7 @@ main a{
   font-size: 1rem;
   font-family: var(--body_font);
   width: clamp(233px, 25vw, 250px);
+  justify-self: center;
 }
 main section{
   justify-content: center;
@@ -40,4 +45,24 @@ main button {
   font-weight: 700;
   font-size: 16px;
   font-family: var(--body_font);
+}
+/* Ordered list */
+.product-list{
+  position: relative;
+  display: grid;
+  gap: 4rem;
+}
+.order-wrapper > span{
+  font-size: 16px;
+  font-weight: 500;
+  padding-bottom: 8px;
+  text-decoration: underline;
+  text-align: start;
+}
+.order-wrapper{
+  position: relative;
+  display: grid;
+  gap: 1rem;
+  border: solid 1px;
+  padding: clamp(8px, 3vw, 40px);
 }

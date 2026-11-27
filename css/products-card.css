@@ -56,11 +56,12 @@
   align-content: center;
 }
 
-.product-card h3 {
+.product-card--default h3 {
   font-size: clamp(16px, 1.7vw, 24px);
   text-align: center;
   padding-top: 0.5rem;
 }
+/*--- PRICE AND RATING ---*/
 .price-info,
 .rating-info {
   font-size: clamp(12px, 1.7vw, 16px);
@@ -89,3 +90,6 @@
   color: #B51904;
   font-weight: 600;
 }
+
+
+/*-- PRODUCT CARD--CART & CHECKOUT --*/

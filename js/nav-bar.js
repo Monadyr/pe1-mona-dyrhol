@@ -1,6 +1,7 @@
 import { categories } from "./categories.js";
 import { fetchProducts } from "./api.js";
 import { createProductCard } from "./products-card.js";
+import { loadCartFromStorage } from "./shopping-cart.js";
 
 const menuBtn = document.querySelector('.menu');
 
@@ -90,4 +91,5 @@ export function navLinks(linkPath, categoryPath){
   categoryLinks(categoryPath)
   hamburgerMenu()
   searchBar()
+  loadCartFromStorage()
 }

@@ -9,9 +9,12 @@
   <script type="module" src="https://kit.fontawesome.com/8d67182890.js" crossorigin="anonymous"></script>
   <title>EME | Cart</title>
   <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/cart.css">
+  <link rel="stylesheet" href="../css/order-list.css">
+  <link rel="stylesheet" href="../css/products-card.css">
   <link rel="stylesheet" href="../css/nav-bar.css">
   <link rel="stylesheet" href="../css/footer.css">
-  <script type="module" src="../js/script.js"></script>
+  <script type="module" src="../js/cart.js"></script>
 </head>
 <body>
   <!-- Navigation bar -->
@@ -71,7 +74,36 @@
     </nav>
   </header>
 
-  <main></main>
+  <main>
+    <h1>Cart</h1>
+    <div class="cart-wrapper">
+      <section class="shopping-cart-container">
+        <h2>Shopping cart</h2>
+
+        <div class="pretitle-container">
+          <div class="descriptive-info">
+            <p>Price</p>
+            <p>Quantity</p>
+          </div>
+            <hr>
+        </div>
+
+        <div class="cart-list"></div>
+        <button type="button" class="clear-cart">Clear all</button>
+      </section>
+
+      <section class="summary">
+        <h2>Summary</h2>
+          <p>Subtotal: <span id="subtotal">0</span></p>
+          <p>Shipping: <span id="shipping">0</span></p>
+          <hr>
+          <p>Total: <span id="total">0</span></p>
+
+          <p class="checkout-btn-msg info-text"></p>
+          <button type="button" class="checkout-btn">Checkout</button>
+      </section>
+    </div>
+  </main>
   
   <footer>
     <hr>
