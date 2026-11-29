@@ -1,3 +1,6 @@
+.page-heading{
+  margin-bottom: 0;
+}
 h2{
   font-family: var(--body_font);
   margin: 0 0 32px 0;

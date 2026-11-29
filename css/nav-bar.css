@@ -2,7 +2,7 @@
 .logo{
   font-family: var(--logo_font);
   font-weight: 700;
-  font-size: clamp(1.5rem, 6vw, 4rem );
+  font-size: clamp(32px, 6vw, 64px);
   color: var(--logo_color);
 }
 /* -- NAVIGATION BAR -- */
@@ -110,11 +110,14 @@
   top: 100%;
   left: -600px;
   background: #fff;
-  transition: left 0.5s ease;
+  transition: left 0.5s ease, visibility 0s linear 0.5s;
   z-index: 99;
+  visibility: hidden;
 }
 .menu-el.open{
   left: 0;
+  visibility: visible;
+  transition: left 0.5s ease, visibility 0s;
 }
 .menu-el ul {
   padding: 1rem 4rem 4rem 1rem;
@@ -145,6 +148,7 @@
   }
   .menu-el{
     left: 0;
+    visibility: visible;
   }
   .menu-el ul {
     flex-direction: row;

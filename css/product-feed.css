@@ -9,6 +9,9 @@ main {
   flex-direction: column;
   gap: clamp(96px, 20vw, 128px);
 }
+.page-heading{
+  margin: 0;
+}
 /* Sections flexbox */
 .product-section,
 .category-section {
@@ -20,6 +23,9 @@ main {
   margin: 0 auto;
 }
 
+.product-section{
+  scroll-margin-top: 152px;
+}
 /* Product section pagination */
 .pagination {
   display: flex;

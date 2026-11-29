@@ -1,9 +1,4 @@
-h1{
-  text-align: center;
-  font-size: clamp(24px 3vw, 40px);
-  font-family: var(--body_font);
-  font-weight: 600;
-}
+/* Login & Register form */
 .form {
   border: solid 1px;
   padding: 40px;

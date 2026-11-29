@@ -74,7 +74,6 @@ function shareProduct(product){
       if(navigator.share){
       await navigator.share({
         title: product.title,
-        text: product.description,
         url: window.location.href
       });
       return;

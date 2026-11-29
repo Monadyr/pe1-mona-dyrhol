@@ -47,8 +47,9 @@ checkoutForm.addEventListener('submit', (event) =>{
   }
 
   const userEmail = sessionStorage.getItem('userEmail');
+  const accessToken = sessionStorage.getItem('accessToken');
 
-  if(!userEmail){
+  if(!userEmail || !accessToken){
     alert('Log in to complete your order.');
     return;
   }
@@ -100,6 +101,20 @@ paymentOptions.forEach((option) => {
   });
 });
 
+// Autofill name and email
+function autofillCheckoutForm(){
+  const fullNameInput = document.getElementById('fullname'); 
+  const emailInput = document.getElementById('email'); 
+  const userName = sessionStorage.getItem('userName');
+  const userEmail = sessionStorage.getItem('userEmail');
+
+  if( userName && fullNameInput){
+    fullNameInput.value = userName.replace('_', " ");
+  }
+  if( userEmail && emailInput){
+    emailInput.value = userEmail;
+  }
+}
 // -- EVENT LISTENER --
   // when choosing country - If Other is chosen, a country input is displayed
 country.addEventListener('change', () => {
@@ -119,6 +134,7 @@ function startApp() {
 
     renderCheckoutCart();
     calculatePrice()
+    autofillCheckoutForm()
 
     dropdownFooter() //footer
     footerYear()//footer year

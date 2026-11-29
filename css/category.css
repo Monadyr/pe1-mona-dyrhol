@@ -1,5 +1,7 @@
 /* products are styled in product-card.css */
-
+.page-heading{
+  margin-bottom: 0;
+}
 /* SORT CHECKBOXES */
 .sort-container{
   position: relative;
