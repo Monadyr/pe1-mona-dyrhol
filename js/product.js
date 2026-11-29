@@ -55,9 +55,20 @@ addCartBtn.addEventListener('click', () => {
 });
 }
 
+// Copy link if share is not supported
+async function copyLink() {
+  try{
+    await navigator.clipboard.writeText(window.location.href);
+    copyMessage.textContent = 'Link copied!';
+  }catch(error){
+    copyMessage.textContent = 'Could not copy link.';
+  }
+  copyMessage.hidden = false;
+}
 // Share function
 function shareProduct(product){
   let timeoutId;
+
   shareBtn.addEventListener('click', async () => {
     try {
       if(navigator.share){
@@ -66,31 +77,29 @@ function shareProduct(product){
         text: product.description,
         url: window.location.href
       });
-    }else{
-      await navigator.clipboard.writeText(window.location.href);
-      copyMessage.hidden = false;
+      return;
+    }
 
-        clearTimeout(timeoutId);
+      await copyLink();
 
-        timeoutId = setTimeout(() => {
-          copyMessage.hidden = true;
-        }, 3000);
-      }
     }catch(error){
-        copyMessage.textContent = 'Could not share link. Please try again.';
-        copyMessage.hidden = false;
+      if(error.name === 'AbortError') return;
+      await copyLink();
+    }
+    clearTimeout(timeoutId);
 
-        clearTimeout(timeoutId);
-
-        timeoutId = setTimeout(() => {
-          copyMessage.hidden = true;
-        }, 3000);
-      }
-  })
+    timeoutId = setTimeout(() =>{
+      copyMessage.hidden = true
+    }, 3000000)
+  });
 }
 // Reviews card 
 function renderReviews(product){
   reviewsWrapper.innerHTML = "";
+
+  if(product.reviews.length === 0){
+    reviewsWrapper.innerHTML = '<p class="info-text">No reviews</p>'
+  }
 
   product.reviews.forEach((review) => {
     const reviewCard = document.createElement('div');
@@ -120,16 +129,20 @@ function renderReviews(product){
 
     ratingInfo.append(userRating, ratingStar)
     reviewCard.append(userName, ratingInfo, userDescription)
-    reviewsWrapper.appendChild(reviewCard)
-    console.log(review)
+    reviewsWrapper.appendChild(reviewCard)    
   })
 }
 
 
 // -- CALL --
 async function startApp() {
+  const spinner = '<div class="spinner" role="status" aria-label="Loading products"></div>';
+  
+  productDetail.innerHTML = spinner;
+
   try{
     const product = await fetchProductById(getId());
+
     renderProduct(product)
     renderReviews(product)
     showAddCartBtn()
@@ -137,11 +150,11 @@ async function startApp() {
     shareProduct(product)
 
     navLinks('../account', '../category') //navigation bar
+  }catch(error){
+    productDetail.innerHTML = '<p>Could not load product. Please try again later.</p>';
+  }
 
     dropdownFooter() //footer
     footerYear()//footer year
-  }catch(error){
-    throw error;
-  }
 }
 startApp()

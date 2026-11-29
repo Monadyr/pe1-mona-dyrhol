@@ -6,8 +6,6 @@ import { createProductCard } from "./products-card.js";
 
 // -- DOM --
 const cartList = document.querySelector(".cart-list");
-const total = document.getElementById('total');
-const purchaseBtn = document.querySelector('purchase-btn');
 const checkoutForm = document.getElementById('checkoutForm');
 const cardInfo = document.getElementById('cardInfo');
 const paymentOptions = document.querySelectorAll('input[name="paymentInfo"]');
@@ -102,6 +100,7 @@ paymentOptions.forEach((option) => {
   });
 });
 
+// -- EVENT LISTENER --
   // when choosing country - If Other is chosen, a country input is displayed
 country.addEventListener('change', () => {
   const isOther = country.value === 'other';
@@ -115,16 +114,13 @@ country.addEventListener('change', () => {
 });
 
 // -- CALL --
-async function startApp() {
-  try{
+function startApp() {
     navLinks('../account', '../category') //navigation bar
+
     renderCheckoutCart();
     calculatePrice()
 
     dropdownFooter() //footer
     footerYear()//footer year
-  }catch(error){
-    throw error;
-  }
 }
 startApp()

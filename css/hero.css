@@ -83,3 +83,14 @@
   flex: 0 0 100%;
   scroll-snap-align: start;
 }
+
+/* Adapt loading spinner */
+.product-carousel > :not(.spinner) {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+.product-carousel > .spinner {
+  flex: 0 0 50px;
+  align-self: center;
+  margin: 2rem auto;
+}

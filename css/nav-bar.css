@@ -42,6 +42,7 @@
   background-position: left clamp(16px, 3vw, 80px) center;
   padding: 8px 16px 8px 48px;
   font-family: inherit;
+  font-size: 1rem;
 }
 
 /* Search product link */

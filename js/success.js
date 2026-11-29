@@ -1,11 +1,11 @@
 import { createProductCard } from "./products-card.js";
 import { navLinks } from "./nav-bar.js";
 import { footerYear, dropdownFooter } from "./footer.js";
-
+// -- DOM --
 const productList = document.querySelector('.product-list');
 const shippingInfo = document.querySelector('.shipping-info');
 const paymentInfo = document.querySelector('.payment-info');
-
+// -- FUNCTION --
 function readOrder(){
   const order = sessionStorage.getItem('order');
 
@@ -31,7 +31,8 @@ function renderShippingInfo(){
   const shipping = order.shipping;
 
   shippingInfo.innerHTML = 
-  `<p>${shipping.country}</p>
+  `<h3>Shipping</h3>
+  <p>${shipping.country}</p>
   <p>${shipping.address}</p>
   <div class="city-zip">
   <p>${shipping.city}</p>
@@ -46,22 +47,18 @@ function renderPaymentInfo(){
 
   const payment = order.payment;
 
-  paymentInfo.innerHTML = `<p>${payment.payment}</p>`
+  paymentInfo.innerHTML = `<h3>Payment</h3><p>${payment.payment}</p>`
 }
 
 // -- CALL --
-async function startApp() {
-  try{
-    navLinks('../account', '../category') //navigation bar
+function startApp() {
+  navLinks('../account', '../category') //navigation bar
 
-    renderOrder()
-    renderShippingInfo()
-    renderPaymentInfo()
+  renderOrder()
+  renderShippingInfo()
+  renderPaymentInfo()
 
-    dropdownFooter() //footer
-    footerYear()//footer year
-  }catch(error){
-    throw error;
-  }
+  dropdownFooter() //footer
+  footerYear()//footer year
 }
 startApp()

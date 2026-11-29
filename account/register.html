@@ -6,6 +6,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-dark-bg/favicon-32x32.png" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-light-bg/favicon-32x32.png" media="(prefers-color-scheme: light)">
   <title>EME | Register</title>
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="./form.css">
@@ -72,7 +74,7 @@
   </header>
 
   <main>
-    <h1>Create a profile</h1>
+    <h1 class="page-heading">Create a profile</h1>
 
     <form class="form">
       <div class="container">
@@ -100,7 +102,7 @@
         </div>
       </div>
 
-      <p class="error-msg" role="alert"></p>
+      <p class="error-msg" role="alert" aria-live="polite"></p>
 
       <button class="form-btn" type="submit">Create a profile</button>
 

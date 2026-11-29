@@ -2,11 +2,7 @@
   margin: 0;
 }
 /*-- PRODUCT CONTAINER --*/
-.heading {
-  font-size: clamp(32px, 5vw, 40px);
-  font-weight: 600;
-  text-align: center;
-}
+
 /* Products container for product feed and category page */
 /* Sections flexbox */
 .product-section,
@@ -91,5 +87,3 @@
   font-weight: 600;
 }
 
-
-/*-- PRODUCT CARD--CART & CHECKOUT --*/

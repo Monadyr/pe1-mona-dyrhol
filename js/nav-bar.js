@@ -3,14 +3,24 @@ import { fetchProducts } from "./api.js";
 import { createProductCard } from "./products-card.js";
 import { loadCartFromStorage } from "./shopping-cart.js";
 
+// -- DOM --
 const menuBtn = document.querySelector('.menu');
 
 // EVENT LISTENER
 function hamburgerMenu(){
+  const menuEl = document.querySelector('.menu-el');
   menuBtn.addEventListener('click', ()=> {
-    const menuEl = document.querySelector('.menu-el');
     menuEl.classList.toggle('open');
   })
+      // Close menu when clicking outside
+  document.addEventListener("click", (event) => {
+    if (
+      !menuEl.contains(event.target) &&
+      !menuBtn.contains(event.target)) 
+      {
+      menuEl.classList.remove('open');
+    }
+  });
 }
 // If the user is logged in, the profile icon will send the user to profile page.
 // if user is not logged in, the icon will send to login page.
@@ -64,7 +74,12 @@ async function searchBar (){
 
   if(!searchInput || !searchResult) return;
 
-  const products = await fetchProducts()
+  let products;
+  try{
+    products = await fetchProducts();
+  }catch(error) {
+    searchResult.textContent = 'Could not load products.';
+  }
 
   searchInput.addEventListener('input', () =>{
     const searchValue = searchInput.value.trim().toLowerCase();

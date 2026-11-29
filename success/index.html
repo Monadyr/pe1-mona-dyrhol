@@ -6,8 +6,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-dark-bg/favicon-32x32.png" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-light-bg/favicon-32x32.png" media="(prefers-color-scheme: light)">
   <title>EME | Success</title>
   <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/success.css">
   <link rel="stylesheet" href="../css/order-list.css">
   <link rel="stylesheet" href="../css/products-card.css">
   <link rel="stylesheet" href="../css/nav-bar.css">
@@ -73,20 +76,20 @@
   </header>
 
   <main>
-    <h1>Thank You for shopping with us.</h1>
+    <h1 class="page-heading">Thank You for shopping with us.</h1>
     <section id="displayOrder">
       <h2>Your purchase:</h2>
       <div class="product-list"></div>
-      <div>
+      <div class="order-info">
         <div class="shipping-info"></div>
         <div class="payment-info"></div>
       </div>
     </section>
 
-    <p>You will recive an email with order confirmation with shipping details soon.</p>
-    <div>
-      <p class="shop-more-link">Not finished yet?</p>
-      <a href="../index.html">Shop more</a>
+    <p class="success-msg">You will recive an email with order confirmation with shipping details soon.</p>
+    <div class="shop-more-wrapper">
+      <p>Not finished yet?</p>
+      <a class="shop-more-btn" href="../index.html">Shop more</a>
     </div>
   </main>
   

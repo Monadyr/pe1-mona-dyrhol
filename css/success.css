@@ -1,0 +1,61 @@
+main{
+  position: relative;
+  display: grid;
+  justify-content: center;
+  gap: 64px;
+}
+.page-heading{
+  max-width: 400px;
+  place-self: center;
+  text-wrap: balance;
+}
+h2{
+  font-family: var(--body_font);
+  margin: 0 0 32px 0;
+  font-weight: 700;
+  font-size: clamp(16px, 2vw, 24px);
+}
+.order-info{
+  display: grid;
+  position: relative;
+  gap: 1rem;
+  margin-top: 64px;
+}
+.shipping-info,
+.payment-info{
+  font-size: clamp(12px, 2vw, 16px);
+  font-weight: 500;
+}
+.shipping-info h3,
+.payment-info h3{
+  font-size: clamp(12px, 2vw, 16px);
+  font-weight: 700;
+}
+.city-zip{
+  display: flex;
+  gap: 6px;
+}
+.product-list{
+  max-width: 600px;
+}
+.success-msg{
+  max-width: 600px;
+  text-wrap: balance;
+  font-weight: 500;
+  place-self: center;
+}
+.shop-more-wrapper{
+  display: grid;
+  position: relative;
+  justify-content: center;
+  gap: 1rem;
+  font-weight: 700;
+  font-size: clamp(16px, 2vw, 20px);
+}
+.shop-more-btn{
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: solid 1px;
+  background-color: var(--button);
+  text-align: center;
+}

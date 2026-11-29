@@ -6,6 +6,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-dark-bg/favicon-32x32.png" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-light-bg/favicon-32x32.png" media="(prefers-color-scheme: light)">
   <title>EME | Product</title>
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="stylesheet" href="../css/product.css">
@@ -74,18 +76,20 @@
 
   <main>
     <section class="product-detail">
-      <h1>Product</h1>
+      <h1 class="page-heading">Product</h1>
     </section>
     <div class="product-action">
       <button type="button" class="add-cart-btn" hidden>
         Add to cart
       </button>
+      <div class="share-container">
       <button type="button" class="share-btn" aria-label="Share product">
           <svg  viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M4 12V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V12M8 6L12 2L16 6M12 2V15" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="#1E1E1E"/>
           </svg>
       </button>
-      <spa class="copy-message" hidden>Link copied!</span>
+      <span role="status" class="copy-message info-text" hidden></span>
+      </div>
     </div>
     <section class="reviews-container">
       <h2>Reviews</h2>

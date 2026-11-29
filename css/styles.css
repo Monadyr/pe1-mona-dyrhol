@@ -38,4 +38,43 @@ main{
   clip: rect(0,0,0,0)
 }
 
+/* -- loading spinner -- */
 
+.spinner {
+    border: 5px solid var(--text_hover); 
+    border-top: 5px solid transparent;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 2rem auto; 
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}
+
+/* -- Page headings --*/
+.page-heading{
+  text-align: center;
+  font-size: clamp(24px, 3vw, 40px);
+  font-family: var(--body_font);
+  font-weight: 600;
+  margin: clamp(32px, 8vw, 64px) 0 0 0;
+  text-wrap: pretty;
+}
+
+/* -- Info text -- */
+.info-text{
+  font-style: italic;
+}

@@ -1,7 +1,9 @@
 import { profileIcon, navLinks } from "../js/nav-bar.js";
 import { createProductCard } from "./products-card.js";
 import { clearCart } from "./shopping-cart.js";
+import { dropdownFooter, footerYear } from "./footer.js";
 
+// -- DOM --
 const accessToken = sessionStorage.getItem('accessToken');
 const productList = document.querySelector('.product-list');
 
@@ -17,10 +19,8 @@ if(!accessToken){
 
   // Display user name from register
   if(profileName && userName){
-  profileName.innerHTML = `Hello ${userName.replaceAll('_', ' ')} !`;
+  profileName.textContent = `Hello ${userName.replaceAll('_', ' ')} !`;
   }
-
-  console.log(userEmail, userName);
 
   // Logout btn and direct to login.html
   logOutBtn.addEventListener('click', () => {
@@ -35,6 +35,7 @@ if(!accessToken){
 profileIcon('../');
 }
 
+// -- FUNCTION --
 function readOrders(){
   const userEmail = sessionStorage.getItem('userEmail');
 
@@ -50,7 +51,9 @@ function renderOrders(){
 
   productList.innerHTML = "";
 
-  if(!orders) return;
+  if(orders.length === 0 ){
+    productList.textContent = "This list is empty."
+  } 
 
   orders.forEach((order) => {
     const orderWrapper = document.createElement('div');
@@ -68,5 +71,14 @@ function renderOrders(){
   });
 }
 
-renderOrders()
-navLinks('.', '../category')
+
+// -- CALL --
+function startApp() {
+    renderOrders()
+
+    navLinks('.', '../category') //navigation bar
+
+    dropdownFooter() //footer
+    footerYear()//footer year
+}
+startApp()

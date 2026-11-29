@@ -1,8 +1,4 @@
 h1{
-  text-align: center;
-  font-size: clamp(24px, 3vw, 40px);
-  font-family: var(--body_font);
-  font-weight: 700;
   margin: clamp(32px, 8vw, 64px) 0;
 }
 h2 {

@@ -29,6 +29,7 @@ h1{
   width: 100%;
   font-family: var(--body_font);
   height: 40px;
+  font-size: 1rem;
 }
 #repeat-psw {
   display: block;

@@ -12,6 +12,7 @@ const prevBtn = document.querySelector('.carousel-btn--prev');
 const nextBtn = document.querySelector('.carousel-btn--next');
 const paginationNextBtn = document.querySelector('.pagination-next-btn');
 const paginationPrevBtn = document.querySelector('.pagination-prev-btn');
+const categorySection = document.querySelector('.category-section');
 
 // -- STATE --
     // Carousel section
@@ -149,6 +150,12 @@ function updatePage(page, products) {
 
 // -- CALL --
 async function startApp() {
+  const spinner = '<div class="spinner" role="status" aria-label="Loading products"></div>';
+  
+  productCarousel.innerHTML = spinner;
+  productsContainer.innerHTML = spinner;
+  categorySection.innerHTML = spinner;
+
   try{
     const products = await fetchProducts();
     renderProductCarousel(products); //hero section
@@ -156,11 +163,16 @@ async function startApp() {
     createCategories(products) //category section
 
     navLinks('./account', './category') //navigation bar
-
-    dropdownFooter() //footer
-    footerYear()//footer year
   }catch(error){
-    throw error;
+    console.error(error);
+    const errorMsg = '<p>Could not load products. Please try again later.</p>';
+
+    productCarousel.innerHTML = errorMsg;
+    productsContainer.innerHTML = errorMsg;
+    categorySection.innerHTML = errorMsg;
   }
+
+  dropdownFooter() //footer
+  footerYear()//footer year
 }
 startApp()

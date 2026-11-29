@@ -4,6 +4,7 @@ import { fetchProducts } from "./api.js";
 import { navLinks } from "./nav-bar.js";
 import { dropdownFooter, footerYear } from "./footer.js";
 
+// -- DOM --
 const heading = document.querySelector('.heading');
 const productsContainer = document.querySelector('.products-container');
 
@@ -11,6 +12,7 @@ const highRating = document.getElementById('highRating');
 const bestPrice = document.getElementById('bestPrice');
 const isOnSale = document.getElementById('isOnSale');
 
+// -- FUNCTION --
 // Checkboxes that sorts the products in at the category page.
 function sortCheckbox(products){
   const sortedProducts = [...products];
@@ -42,8 +44,6 @@ function sortCheckbox(products){
   return sortedProducts;
 }
 
-
-
 function renderCategory(products){
   const params = new URLSearchParams(window.location.search);
   const categoryTitle = params.get('category');
@@ -70,12 +70,13 @@ function renderCategory(products){
     const productCard = createProductCard(product);
     productsContainer.appendChild(productCard);
   })
-
 }
-
 
 // CALL
 async function startApp() {
+  const spinner = '<div class="spinner" role="status" aria-label="Loading products"></div>';
+  
+  productsContainer.innerHTML = spinner;
   try{
     const products = await fetchProducts();
     renderCategory(products);
@@ -85,10 +86,11 @@ async function startApp() {
     });
 
     navLinks('../account', '.')
+  }catch(error){
+    productsContainer.innerHTML = '<p>Could not load products. Please try again later.</p>';
+  }
+
     dropdownFooter() //footer
     footerYear()//footer year
-  }catch(error){
-    throw error;
-  }
 }
 startApp()

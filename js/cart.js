@@ -5,9 +5,6 @@ import { createProductCard } from "./products-card.js";
 
 // -- DOM -- 
 const cartList = document.querySelector(".cart-list");
-const subTotal = document.getElementById('subtotal');
-const shipping = document.getElementById('shipping');
-const total = document.getElementById('total');
 const checkoutBtn = document.querySelector(".checkout-btn");
 const checkoutBtnMsg = document.querySelector('.checkout-btn-msg');
 const clearCartBtn = document.querySelector('.clear-cart');
@@ -62,8 +59,7 @@ clearCartBtn.addEventListener('click', () => {
 
 
 // -- CALL --
-async function startApp() {
-  try{
+function startApp() {
     navLinks('../account', '../category') //navigation bar
 
     renderCart();
@@ -71,8 +67,5 @@ async function startApp() {
 
     dropdownFooter() //footer
     footerYear()//footer year
-  }catch(error){
-    throw error;
-  }
 }
 startApp()
