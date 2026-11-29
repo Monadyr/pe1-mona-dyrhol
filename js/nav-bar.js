@@ -68,7 +68,7 @@ function categoryLinks(categoryPath){
   })
 }
 // Search function with result displayed in a container
-async function searchBar (){
+async function searchBar (productPath){
   const searchInput = document.querySelector('.search input');
   const searchResult = document.querySelector('.search-result');
 
@@ -95,7 +95,7 @@ async function searchBar (){
       tag.toLowerCase().includes(searchValue))
     )
     matchingProducts.slice(0,4).forEach((product) => {
-      const productCard = createProductCard(product);
+      const productCard = createProductCard(product, 'default', productPath);
       productCard.classList.add('search-products')
       searchResult.appendChild(productCard)
     })
@@ -112,10 +112,10 @@ async function searchBar (){
   });
 }
 
-export function navLinks(linkPath, categoryPath){
+export function navLinks(linkPath, categoryPath, productPath){
   profileIcon(linkPath)
   categoryLinks(categoryPath)
   hamburgerMenu()
-  searchBar()
+  searchBar(productPath)
   loadCartFromStorage()
 }

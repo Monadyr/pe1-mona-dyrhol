@@ -52,7 +52,7 @@ function renderPaymentInfo(){
 
 // -- CALL --
 function startApp() {
-  navLinks('../account', '../category') //navigation bar
+  navLinks('../account', '../category', '..') //navigation bar
 
   renderOrder()
   renderShippingInfo()

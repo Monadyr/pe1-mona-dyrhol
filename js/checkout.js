@@ -130,7 +130,7 @@ country.addEventListener('change', () => {
 
 // -- CALL --
 function startApp() {
-    navLinks('../account', '../category') //navigation bar
+    navLinks('../account', '../category', '..') //navigation bar
 
     renderCheckoutCart();
     calculatePrice()

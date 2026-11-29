@@ -76,7 +76,7 @@ function renderOrders(){
 function startApp() {
     renderOrders()
 
-    navLinks('.', '../category') //navigation bar
+    navLinks('.', '../category', '..') //navigation bar
 
     dropdownFooter() //footer
     footerYear()//footer year

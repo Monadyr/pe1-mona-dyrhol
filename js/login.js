@@ -59,7 +59,7 @@ loginForm.addEventListener('submit', logIn)
 function startApp() {
   redirectIfLoggedIn()
   
-  navLinks('.', '../category') //navigation bar
+  navLinks('.', '../category', '..') //navigation bar
 
   dropdownFooter() //footer
   footerYear()//footer year

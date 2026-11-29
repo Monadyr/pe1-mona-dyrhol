@@ -148,7 +148,7 @@ async function startApp() {
     setupAddToCart(product)
     shareProduct(product)
 
-    navLinks('../account', '../category') //navigation bar
+    navLinks('../account', '../category', '..') //navigation bar
   }catch(error){
     productDetail.innerHTML = '<p>Could not load product. Please try again later.</p>';
   }

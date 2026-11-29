@@ -73,7 +73,7 @@ registerForm.addEventListener('submit', createNewUser)
 function startApp() {
   redirectIfLoggedIn()
   
-  navLinks('.', '../category') //navigation bar
+  navLinks('.', '../category', '..') //navigation bar
 
   dropdownFooter() //footer
   footerYear()//footer year

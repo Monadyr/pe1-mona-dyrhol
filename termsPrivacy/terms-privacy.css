@@ -1,0 +1,16 @@
+.info-page {
+  max-width: 800px;
+  margin: 64px auto;
+  padding: 0 16px;
+  display: grid;
+  gap: 64px;
+}
+.page-heading{
+  margin: 0;
+}
+
+.info-page h2 {
+  margin-bottom: 16px;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 500;
+}

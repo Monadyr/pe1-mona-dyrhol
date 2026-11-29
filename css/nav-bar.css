@@ -21,7 +21,7 @@
   flex-wrap: wrap;
   justify-content: space-between;
   margin: 0 auto;
-  align-items: end;
+  align-items: center;
 }
 
 .search{
@@ -159,7 +159,6 @@
   .top-bar{
     display: grid;
     grid-template-rows: auto auto;
-    align-items: center;
   }
   .logo{
     grid-column: 1;

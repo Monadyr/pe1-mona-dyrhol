@@ -24,7 +24,6 @@ export async function fetchProductById(id) {
   }
 
   const result = await response.json();
-  console.log(result.data)
 
   return result.data;
 }

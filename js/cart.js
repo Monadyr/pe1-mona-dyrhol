@@ -20,7 +20,7 @@ function renderCart(){
   }
   
   cart.forEach((product) => {
-    const productCard = createProductCard(product, 'cart');
+    const productCard = createProductCard(product, 'cart', '..');
     cartList.appendChild(productCard);
 
     const addQuantity = productCard.querySelector('.add-quantity');
@@ -60,7 +60,7 @@ clearCartBtn.addEventListener('click', () => {
 
 // -- CALL --
 function startApp() {
-    navLinks('../account', '../category') //navigation bar
+    navLinks('../account', '../category', '..') //navigation bar
 
     renderCart();
     calculatePrice()

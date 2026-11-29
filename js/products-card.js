@@ -1,6 +1,6 @@
 
 // Shared function that displays different types of products card depending on where it is displayed. 
-export function createProductCard(product, type = 'default') {
+export function createProductCard(product, type = 'default', productPath = '.') {
   const productCard = document.createElement('article');
   productCard.classList.add('product-card', `product-card--${type}`);
 
@@ -95,10 +95,10 @@ export function createProductCard(product, type = 'default') {
     infoContainer.append(ratingPriceDetails, description, tagsContainer);
   }
 
-// Product card for shooping cart 
+// Product card for shopping cart 
   if(type === 'cart'){
     const link = document.createElement('a');
-    link.href = `/product/index.html?id=${product.id}`;
+    link.href = `${productPath}/product/index.html?id=${product.id}`;
     link.classList.add('product-link-cart');
 
     const quantityWrapper = document.createElement('div');
@@ -150,7 +150,7 @@ export function createProductCard(product, type = 'default') {
   // Default clickable product card
   if (type === 'default') {
     const link = document.createElement('a');
-    link.href = `/product/index.html?id=${product.id}`;
+    link.href = `${productPath}/product/index.html?id=${product.id}`;
     link.classList.add('product-link');
 
     link.appendChild(productCard);

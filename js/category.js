@@ -67,7 +67,7 @@ function renderCategory(products){
   const sortedProducts = sortCheckbox(categoryProducts);
 
   sortedProducts.forEach((product) => {
-    const productCard = createProductCard(product);
+    const productCard = createProductCard(product, 'default', '..');
     productsContainer.appendChild(productCard);
   })
 }
@@ -85,7 +85,7 @@ async function startApp() {
       checkbox.addEventListener('change', () => renderCategory(products));
     });
 
-    navLinks('../account', '.')
+    navLinks('../account', '.', '..')
   }catch(error){
     productsContainer.innerHTML = '<p>Could not load products. Please try again later.</p>';
   }
