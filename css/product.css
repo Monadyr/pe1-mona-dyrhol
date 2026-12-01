@@ -5,13 +5,13 @@
   grid-template-columns: 1fr;
   gap: 34px;
   max-width: 100%;
-  margin: 0 auto;
+  margin: clamp(32px, 8vw, 64px) auto 0;
 }
 .product-card--detail img {
   display: block;
   max-width: 450px;
-  max-height: 500px;
-  object-fit: contain;
+
+  object-fit: cover;
   width: 100%;
   height: auto;
   margin: 0 auto;
@@ -26,6 +26,7 @@
 .product-card--detail .info-container h1 {
   text-align: center;
   font-size: clamp(24px, 3vw, 32px);
+  font-weight: 600;
 }
 .product-card--detail .rating-price-details {
   display: flex;
@@ -36,6 +37,7 @@
   flex-direction: column;
   gap: 0;
 }
+
 .price-title,
 .rating-title {
   font-weight: 600;

@@ -21,6 +21,10 @@ h2{
 .back-cart-btn:hover{
   background-color: var(--button_hover);
 }
+.purchase-btn:active,
+.back-cart-btn:active{
+  color: var(--body_font);
+}
 .checkout-actions{
   justify-content: center;
   display: flex;
@@ -124,7 +128,7 @@ legend{
   width: fit-content;
 }
 
-/* Desktop main layout */
+/* Desktop layout */
 @media (min-width: 950px) {
 main {
     display: grid;

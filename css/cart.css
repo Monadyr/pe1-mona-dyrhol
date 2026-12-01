@@ -19,10 +19,7 @@ h2 {
   justify-self: end;
   height: fit-content;
 }
-.clear-cart:hover {
-  background-color: var(--button_hover);
-}
-/* Button */
+/* Checkout button */
 .checkout-btn{
   width: clamp(161px, 30vw, 226px);
   padding: 8px 0;
@@ -34,8 +31,13 @@ h2 {
   background-color: var(--button);
   margin: 2rem 0;
 }
-.checkout-btn:hover {
+.checkout-btn:hover,
+.clear-cart:hover {
   background-color: var(--button_hover);
+}
+.checkout-btn:active,
+.clear-cart:active{
+  color: var(--text_hover);
 }
 
 @media(min-width: 950px){

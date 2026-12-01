@@ -1,246 +1,403 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Review your order, enter your delivery details, and complete the checkout process.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-dark-bg/favicon-32x32.png" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-light-bg/favicon-32x32.png" media="(prefers-color-scheme: light)">
-  <title>EME | Checkout</title>
-  <link rel="stylesheet" href="../css/styles.css">
-  <link rel="stylesheet" href="../css/checkout.css">
-  <link rel="stylesheet" href="../css/order-list.css">
-  <link rel="stylesheet" href="../css/products-card.css">
-  <link rel="stylesheet" href="../css/nav-bar.css">
-  <link rel="stylesheet" href="../css/footer.css">
-  <script type="module" src="../js/checkout.js"></script>
-</head>
-<body>
-  <!-- Navigation bar -->
-  <header class="header">
-
-    <nav class="top-bar">
-    <div class="mobile-menu-container">
-        <button class="menu" >
-          <span class="screen_readers">
-            Menu
-          </span>
-            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="21" height="14" transform="translate(3.5 7)" fill="white"/>
-            <path d="M3.5 21V18.6667H24.5V21H3.5ZM3.5 15.1667V12.8333H24.5V15.1667H3.5ZM3.5 9.33333V7H24.5V9.33333H3.5Z" fill="#1D1B20"/>
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <meta name="description" content="Review your order, enter your delivery details, and complete the checkout process.">
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="../assets/favicon-dark-bg/favicon-32x32.png"
+      media="(prefers-color-scheme: dark)">
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="../assets/favicon-light-bg/favicon-32x32.png"
+      media="(prefers-color-scheme: light)">
+    <title>EME | Checkout</title>
+    <link rel="stylesheet" href="../css/styles.css" >
+    <link rel="stylesheet" href="../css/checkout.css" >
+    <link rel="stylesheet" href="../css/order-list.css" >
+    <link rel="stylesheet" href="../css/products-card.css" >
+    <link rel="stylesheet" href="../css/nav-bar.css" >
+    <link rel="stylesheet" href="../css/footer.css" >
+    <script type="module" src="../js/checkout.js"></script>
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <header class="header">
+      <nav class="top-bar">
+        <div class="mobile-menu-container">
+          <button class="menu">
+            <span class="screen_readers"> Menu </span>
+            <svg
+              aria-hidden="true"
+              width="28"
+              height="28"
+              viewBox="0 0 28 28"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                width="21"
+                height="14"
+                transform="translate(3.5 7)"
+                fill="white"
+              />
+              <path
+                d="M3.5 21V18.6667H24.5V21H3.5ZM3.5 15.1667V12.8333H24.5V15.1667H3.5ZM3.5 9.33333V7H24.5V9.33333H3.5Z"
+                fill="#1D1B20"
+              />
             </svg>
-        </button>
+          </button>
 
-        <aside class="menu-el">
-          <ul class="nav-links">
-            <li class="nav-link"><a href="">Category link</a></li>
-          </ul>
-        </aside>
-      </div>
-      <a class="logo" href="../index.html"><span>EME</span></a>
+          <aside class="menu-el">
+            <ul class="nav-links">
+              <li class="nav-link"><a href="">Category link</a></li>
+            </ul>
+          </aside>
+        </div>
+        <a class="logo" href="../index.html"><span>EME</span></a>
 
-      <div class="nav-bar">
-
+        <div class="nav-bar">
           <a href="../account/login.html" class="profile" id="profile-link">
-            <span class="screen_readers">
-              Profile
-            </span>
-              <svg aria-hidden="true" width="13" height="20" viewBox="0 0 13 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect width="13" height="19.875" fill="white"/>
-              <path d="M10 4C10 5.933 8.433 7.5 6.5 7.5C4.567 7.5 3 5.933 3 4C3 2.067 4.567 0.5 6.5 0.5C8.433 0.5 10 2.067 10 4Z" stroke="black"/>
-              <path d="M0.5625 19.875C0.562502 4.04167 12.4375 4.04167 12.4375 19.875" stroke="black"/>
-              </svg>
+            <span class="screen_readers"> Profile </span>
+            <svg
+              aria-hidden="true"
+              width="13"
+              height="20"
+              viewBox="0 0 13 20"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect width="13" height="19.875" fill="white" />
+              <path
+                d="M10 4C10 5.933 8.433 7.5 6.5 7.5C4.567 7.5 3 5.933 3 4C3 2.067 4.567 0.5 6.5 0.5C8.433 0.5 10 2.067 10 4Z"
+                stroke="black"
+              />
+              <path
+                d="M0.5625 19.875C0.562502 4.04167 12.4375 4.04167 12.4375 19.875"
+                stroke="black"
+              />
+            </svg>
           </a>
 
           <a href="../cart/index.html" class="cart">
-            <span class="screen_readers">
-              Shopping cart
-            </span>
-              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect width="20" height="19.0767" fill="white"/>
-              <path d="M1 1H4.33333L6.56667 12.1583C6.64287 12.542 6.85159 12.8866 7.15629 13.1319C7.46099 13.3772 7.84225 13.5075 8.23333 13.5H16.3333C16.7244 13.5075 17.1057 13.3772 17.4104 13.1319C17.7151 12.8866 17.9238 12.542 18 12.1583L19.3333 5.16667H5.16667M10.0513 17.2434C10.0513 17.7036 9.67821 18.0767 9.21797 18.0767C8.75773 18.0767 8.38464 17.7036 8.38464 17.2434C8.38464 16.7831 8.75773 16.41 9.21797 16.41C9.67821 16.41 10.0513 16.7831 10.0513 17.2434ZM16.1154 17.2434C16.1154 17.7036 15.7423 18.0767 15.282 18.0767C14.8218 18.0767 14.4487 17.7036 14.4487 17.2434C14.4487 16.7831 14.8218 16.41 15.282 16.41C15.7423 16.41 16.1154 16.7831 16.1154 17.2434Z" stroke-linecap="round" stroke-linejoin="round" stroke="#1E1E1E"/>
-              </svg>
-            <span id="cartCount">
-              0
-            </span>
+            <span class="screen_readers"> Shopping cart </span>
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect width="20" height="19.0767" fill="white" />
+              <path
+                d="M1 1H4.33333L6.56667 12.1583C6.64287 12.542 6.85159 12.8866 7.15629 13.1319C7.46099 13.3772 7.84225 13.5075 8.23333 13.5H16.3333C16.7244 13.5075 17.1057 13.3772 17.4104 13.1319C17.7151 12.8866 17.9238 12.542 18 12.1583L19.3333 5.16667H5.16667M10.0513 17.2434C10.0513 17.7036 9.67821 18.0767 9.21797 18.0767C8.75773 18.0767 8.38464 17.7036 8.38464 17.2434C8.38464 16.7831 8.75773 16.41 9.21797 16.41C9.67821 16.41 10.0513 16.7831 10.0513 17.2434ZM16.1154 17.2434C16.1154 17.7036 15.7423 18.0767 15.282 18.0767C14.8218 18.0767 14.4487 17.7036 14.4487 17.2434C14.4487 16.7831 14.8218 16.41 15.282 16.41C15.7423 16.41 16.1154 16.7831 16.1154 17.2434Z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke="#1E1E1E"
+              />
+            </svg>
+            <span id="cartCount"> 0 </span>
           </a>
-
-      </div>
-      <search class="search">
-        <input type="search" id="productSearch" name="productSearch" aria-label="search products" placeholder="Search product..">
-        <div class="search-result"></div>
-      </search>
-    </nav>
-  </header>
-
-  <main>
-    <h1 class="page-heading">Checkout</h1>
-    <section class="shopping-cart-container">
-      <h2>Shopping cart</h2>
-      <div class="pretitle-container">
-        <div class="descriptive-info">
-          <p>Price</p>
-          <p>Quantity</p>
         </div>
-          <hr>
-      </div>
+        <search class="search">
+          <input
+            type="search"
+            id="productSearch"
+            name="productSearch"
+            aria-label="search products"
+            placeholder="Search product..">
+          <div class="search-result"></div>
+        </search>
+      </nav>
+    </header>
 
+    <main>
+      <h1 class="page-heading">Checkout</h1>
+      <section class="shopping-cart-container">
+        <h2>Shopping cart</h2>
+        <div class="pretitle-container">
+          <div class="descriptive-info">
+            <p>Price</p>
+            <p>Quantity</p>
+          </div>
+          <hr >
+        </div>
 
-      <div class="cart-list">
-      </div>
-    </section>
+        <div class="cart-list"></div>
+      </section>
 
-    <section class="summary">
-      <h3>Summary:</h3>
-      <p>Subtotal:<span id="subtotal">0</span></p>
-      <p>Shipping:<span id="shipping">0</span></p>
-      <hr>
-      <p>Total:<span id="total">0</span></p>
-    </section>
+      <section class="summary">
+        <h3>Summary:</h3>
+        <p>Subtotal:<span id="subtotal">0</span></p>
+        <p>Shipping:<span id="shipping">0</span></p>
+        <hr >
+        <p>Total:<span id="total">0</span></p>
+      </section>
 
-    <form id="checkoutForm">
-      <fieldset id="shippingInfo">
-      <legend>Shipping Address</legend>
+      <form id="checkoutForm">
+        <fieldset id="shippingInfo">
+          <legend>Shipping Address</legend>
 
-        <label for="fullname">
-          Full Name
-          <input type="text" name="fullname" id="fullname" autocomplete="name" placeholder="Enter full name" required>
-        </label>
-
-        <label for="email">
-          Email
-          <input type="email" name="email" id="email" autocomplete="email" placeholder="Enter email" required>
-        </label>
-
-        <label for="phone">
-          Phone
-          <input type="tel" name="phone" id="phone" autocomplete="tel" placeholder="+47 123 45 678" required>
-        </label>
-
-        <label for="country">
-          Country
-          <select name="country" id="country" autocomplete="country-name" required>
-            <option value="">Select Country</option>
-            <option value="norway">Norway</option>
-            <option value="sweden">Sweden</option>
-            <option value="denmark">Denmark</option>
-            <option value="finland">Finland</option>
-            <option value="other">Other</option>
-          </select>
-          <input type="text" id="typeCountry" name="otherCountry" aria-label="Other country" autocomplete="country-name" placeholder="Type country" hidden>
-        </label>
-
-        <label for="address">
-          Address
-         <input type="text" id="address" name="address" autocomplete="address-line1" placeholder="Enter street address" required>
-        </label>
-
-      <div>
-        <label for="city">
-          City
-          <input type="text" name="city" id="city" autocomplete="address-level2" placeholder="Enter city" required>
-        </label>
-
-        <label for="zip">
-          Zip Code
-         <input type="text" name="zip" id="zip" autocomplete="postal-code" placeholder="Enter zip code" required>
-        </label>
-
-      </div>
-
-    </fieldset>
-
-    <fieldset id="paymentInfo">
-      <legend>Payment method</legend>
-      <label for="creditCard">
-        <input type="radio" name="paymentInfo" id="creditCard" value="creditCard" required>
-        Credit Card
-      </label>
-
-      <div id="cardInfo" hidden>
-        <label for="cardName">
-          Name on card
-          <input type="text" id="cardName" name="cardName" placeholder="Enter name on card" disabled required>
-        </label>
-
-        <label for="cardNumber">
-          Card number
-          <input type="text" id="cardNumber" name="cardNumber" inputmode="numeric" placeholder="Enter card number" disabled required>
-        </label>
-
-        <div class="security-wrapper">
-          <label for="exDate">
-            Expiration date
-            <input type="text" id="exDate" name="exDate" placeholder="01/26" disabled required>
+          <label for="fullname">
+            Full Name
+            <input
+              type="text"
+              name="fullname"
+              id="fullname"
+              autocomplete="name"
+              placeholder="Enter full name"
+              required
+            >
           </label>
 
-          <label for="cvv">
-            CVV
-            <input type="text" id="cvv" name="cvv" inputmode="numeric" placeholder="123" disabled required>
+          <label for="email">
+            Email
+            <input
+              type="email"
+              name="email"
+              id="email"
+              autocomplete="email"
+              placeholder="Enter email"
+              required
+            >
           </label>
+
+          <label for="phone">
+            Phone
+            <input
+              type="tel"
+              name="phone"
+              id="phone"
+              autocomplete="tel"
+              placeholder="+47 123 45 678"
+              required
+            >
+          </label>
+
+          <label for="country">
+            Country
+            <select
+              name="country"
+              id="country"
+              autocomplete="country-name"
+              required
+            >
+              <option value="">Select Country</option>
+              <option value="norway">Norway</option>
+              <option value="sweden">Sweden</option>
+              <option value="denmark">Denmark</option>
+              <option value="finland">Finland</option>
+              <option value="other">Other</option>
+            </select>
+          </label>
+          <input
+              type="text"
+              id="typeCountry"
+              name="otherCountry"
+              aria-label="Other country"
+              autocomplete="country-name"
+              placeholder="Type country"
+              hidden
+          >
+          <label for="address">
+            Address
+            <input
+              type="text"
+              id="address"
+              name="address"
+              autocomplete="address-line1"
+              placeholder="Enter street address"
+              required
+            >
+          </label>
+
+          <div>
+            <label for="city">
+              City
+              <input
+                type="text"
+                name="city"
+                id="city"
+                autocomplete="address-level2"
+                placeholder="Enter city"
+                required
+              >
+            </label>
+
+            <label for="zip">
+              Zip Code
+              <input
+                type="text"
+                name="zip"
+                id="zip"
+                autocomplete="postal-code"
+                placeholder="Enter zip code"
+                required
+              >
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset id="paymentInfo">
+          <legend>Payment method</legend>
+          <label for="creditCard">
+            <input
+              type="radio"
+              name="paymentInfo"
+              id="creditCard"
+              value="creditCard"
+              required
+            >
+            Credit Card
+          </label>
+
+          <div id="cardInfo" hidden>
+            <label for="cardName">
+              Name on card
+              <input
+                type="text"
+                id="cardName"
+                name="cardName"
+                placeholder="Enter name on card"
+                disabled
+                required
+              >
+            </label>
+
+            <label for="cardNumber">
+              Card number
+              <input
+                type="text"
+                id="cardNumber"
+                name="cardNumber"
+                inputmode="numeric"
+                placeholder="Enter card number"
+                disabled
+                required
+              >
+            </label>
+
+            <div class="security-wrapper">
+              <label for="exDate">
+                Expiration date
+                <input
+                  type="text"
+                  id="exDate"
+                  name="exDate"
+                  placeholder="01/26"
+                  disabled
+                  required
+                >
+              </label>
+
+              <label for="cvv">
+                CVV
+                <input
+                  type="text"
+                  id="cvv"
+                  name="cvv"
+                  inputmode="numeric"
+                  placeholder="123"
+                  disabled
+                  required
+                >
+              </label>
+            </div>
+          </div>
+
+          <label for="invoice">
+            <input
+              type="radio"
+              name="paymentInfo"
+              id="invoice"
+              value="invoice"
+            >
+            Invoice
+          </label>
+
+          <label for="applePay">
+            <input
+              type="radio"
+              name="paymentInfo"
+              id="applePay"
+              value="applePay"
+            >
+            Apple Pay
+          </label>
+
+          <label for="googlePay">
+            <input
+              type="radio"
+              name="paymentInfo"
+              id="googlePay"
+              value="googlePay"
+            >
+            Google Pay
+          </label>
+        </fieldset>
+      </form>
+      <div class="checkout-actions">
+        <button type="button" class="back-cart-btn">Go back to cart</button>
+        <button type="submit" form="checkoutForm" class="purchase-btn">
+          Purchase
+        </button>
+      </div>
+    </main>
+
+    <footer>
+      <hr >
+      <div class="footer">
+        <div class="dropdown footer-section">
+          <h3 class="footer-header">Customer service</h3>
+          <div class="dropdown-el">
+            <button class="dropdown-btn">Delivery information</button>
+            <p class="dropdown-body">
+              Estimated delivery is 3-7 days. <br >
+              Free shipping worldwide! <br >
+              <i>Please note: No real orders will be shipped.</i>
+            </p>
+          </div>
+          <div class="dropdown-el">
+            <button class="dropdown-btn">Payment</button>
+            <ul class="dropdown-body list-el">
+              <li>Google Pay</li>
+              <li>Apple Pay</li>
+              <li>Invoice</li>
+              <li>Credit Card</li>
+            </ul>
+          </div>
+          <div class="dropdown-el">
+            <button class="dropdown-btn">Contact</button>
+            <a
+              href="mailto:eme@onlineshop.no?subject=Inquiry"
+              aria-label="Send email to online store"
+              class="dropdown-body"
+              >Eme@onlineshop.no</a
+            >
+          </div>
         </div>
-      </div>
-
-      <label for="invoice">
-        <input type="radio" name="paymentInfo" id="invoice" value="invoice">
-        Invoice
-      </label>
-
-      <label for="applePay">
-        <input type="radio" name="paymentInfo" id="applePay" value="applePay">
-        Apple Pay
-      </label>
-
-      <label for="googlePay">
-        <input type="radio" name="paymentInfo" id="googlePay" value="googlePay">
-        Google Pay
-      </label>
-    </fieldset>
-  </form>
-    <div class="checkout-actions">
-      <button type="button" class="back-cart-btn">Go back to cart</button>
-      <button type="submit" form="checkoutForm" class="purchase-btn">Purchase</button>
-    </div>
-  </main>
-  
-  <footer>
-    <hr>
-    <div class="footer">
-    <div class="dropdown footer-section">
-      <h3 class="footer-header">Customer service</h3>
-      <div class="dropdown-el">
-        <button class="dropdown-btn">Delivery information</button>
-        <p class="dropdown-body">Estimated delivery is 3-7 days. </br> Free shipping worldwide! 
-        </br> <i>Please note: No real orders will be shipped.</i></p>
-      </div>
-      <div class="dropdown-el">
-        <button class="dropdown-btn">Payment</button>
-        <ul class="dropdown-body list-el">
-          <li>Google Pay</li>
-          <li>Apple Pay</li>
-          <li>Invoice</li>
-          <li>Credit Card</li>
-        </ul>
-      </div>
-      <div class="dropdown-el">
-        <button class="dropdown-btn">Contact</button>
-        <a href="mailto:eme@onlineshop.no?subject=Inquiry" aria-label="Send email to online store" class="dropdown-body">Eme@onlineshop.no</a>
-      </div>
-    </div>
-      <div class="footer-section">
-        <h3 class="footer-header">Account</h3>
+        <div class="footer-section">
+          <h3 class="footer-header">Account</h3>
           <a href="../account/login.html">My account</a>
-      </div>
-      <div class="footer-section">
-        <h3 class="footer-header">More information</h3>
+        </div>
+        <div class="footer-section">
+          <h3 class="footer-header">More information</h3>
           <a href="../termsPrivacy/terms.html">Term & conditions</a>
           <a href="../termsPrivacy/privacy.html">Privacy</a>
+        </div>
       </div>
-    </div>
-    <p class="copyright">&copy; <span id="year"> </span> EME </p>
-  </footer>
-</body>
+      <p class="copyright">&copy; <span id="year"> </span> EME</p>
+    </footer>
+  </body>
 </html>

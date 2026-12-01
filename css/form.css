@@ -1,3 +1,9 @@
+h2{
+  font-size: 24px;
+  font-weight: 500;
+  text-align: center;
+  margin: 0 auto 8px;
+}
 /* Login & Register form */
 .form {
   border: solid 1px;
@@ -63,7 +69,14 @@
   width: 100%;
   font-size: 1rem;
 }
-
+.form-btn:hover,
+.link-section a:hover{
+  background: var(--button_hover);
+}
+.form-btn:active,
+.link-section a:active{
+  color: var(--text_hover);
+}
 @media(min-width: 700px){
   .form-btn,
   .link-section a,

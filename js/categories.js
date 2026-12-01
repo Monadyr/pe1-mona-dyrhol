@@ -23,7 +23,7 @@ export function createCategories(products){
     wrapper.classList.add('category-wrapper');
 
     const link = document.createElement('a');
-    link.href = `../category/index.html?category=${category.title}`;
+    link.href = `./category/index.html?category=${category.title}`;
 
     const title = document.createElement('h3');
     title.classList.add('category-title');
