@@ -30,9 +30,8 @@
 .product-card--default > img {
   aspect-ratio: 288 / 349;
   width: 100%;
+  height: auto;
   object-fit: cover;
-}
-.product-card--default > img {
   transition: transform 0.3s ease;
 }
 

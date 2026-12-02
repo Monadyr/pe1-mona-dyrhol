@@ -11,9 +11,24 @@ Product data is retrieved from the Noroff API, which is also used for user regis
 
 The main focus of this project is to combine responsive design, accessibility, user experience and dynamic functionality using HTML, CSS and vanilla JavaScript.
 
-## Project Goals
-The main goals of this project were to:
+## Getting Started
+1.	Clone this repository.
+2.	Open `index.html` in your browser.
 
+## Live Website
+The website is deployed using GitHub Pages.
+
+[https://monadyr.github.io/pe1-mona-dyrhol/index.html]
+
+
+## File Structure
+The project is organized into separate folders to improve readability, maintainability and code reuse.
+
+### Folders
+- `assets/` – Contains images, icons and visual resources.
+- `css/` – Contains stylesheets for individual pages and reusable components.
+- `js/` – Contains JavaScript modules and application logic.
+- `HTML` files is organized into separate folders. 
 
 ## Pages
 
@@ -183,15 +198,6 @@ Session storage is used to store:
 - Form validation.
 - Text feedback in cart when user tries to proceed when cart is empty or logged out.
 - Alert is displayed if user tries to complete checkout with a empty cart or when logged out.
-
-## Getting Started
-1.	Clone this repository.
-2.	Open `index.html` in your browser.
-
-## Live Website
-The website is deployed using GitHub Pages.
-
-https://monadyr.github.io/pe1-mona-dyrhol/index.html
 
 ## Acknowledgements
 - Noroff School of Technology and Digital Media.

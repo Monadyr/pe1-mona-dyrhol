@@ -5,6 +5,25 @@ h2 {
   font-size: 24px;
   font-weight: 500;
 }
+/* Quantity arrows */
+.quantity-wrapper{
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 5px;
+  height: fit-content;
+  align-self: center;
+}
+.quantity-arrows{
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+}
+.quantity-arrows button{
+  border: none;
+  background: transparent;
+  padding: 0;
+}
 /* Clear cart button */
 .clear-cart{
   border-radius: 3px;
@@ -22,22 +41,7 @@ h2 {
 /* Checkout button */
 .checkout-btn{
   width: clamp(161px, 30vw, 226px);
-  padding: 8px 0;
-  font-size: clamp(16px,3vw,20px);
-  font-weight: 700;
-  font-family: var(--body_font);
-  border-radius: 8px;
-  border: solid 1px;
-  background-color: var(--button);
   margin: 2rem 0;
-}
-.checkout-btn:hover,
-.clear-cart:hover {
-  background-color: var(--button_hover);
-}
-.checkout-btn:active,
-.clear-cart:active{
-  color: var(--text_hover);
 }
 
 @media(min-width: 950px){

@@ -68,24 +68,6 @@
   display: flex;
   flex-direction: column;
 }
-.quantity-wrapper{
-  display: flex;
-  align-items: center;
-  position: relative;
-  gap: 5px;
-  height: fit-content;
-  align-self: center;
-}
-.quantity-arrows{
-  display: flex;
-  flex-direction: column;
-  align-self: center;
-}
-.quantity-arrows button{
-  border: none;
-  background: transparent;
-  padding: 0;
-}
 .quantity{
   background-color: var(--button_hover);
   padding: 1px 9px;

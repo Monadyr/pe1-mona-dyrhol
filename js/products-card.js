@@ -113,6 +113,7 @@ export function createProductCard(product, type = 'default', productPath = '.') 
     <path d="M6.24506 5.6205L3.85114 8.01441L3.12256 7.28583L6.24506 4.16333L9.36756 7.28583L8.63897 8.01441L6.24506 5.6205Z" fill="#1D1B20"/>
     </svg>`;
     addQuantity.classList.add('add-quantity');
+    addQuantity.setAttribute('aria-label', 'Increase quantity');
 
     const removeQuantity = document.createElement('button');
     removeQuantity.type = 'button';
@@ -120,6 +121,7 @@ export function createProductCard(product, type = 'default', productPath = '.') 
     <path d="M6.24518 6.8695L8.63909 4.47558L9.36768 5.20417L6.24518 8.32667L3.12268 5.20417L3.85126 4.47558L6.24518 6.8695Z" fill="#1D1B20"/>
     </svg>`;
     removeQuantity.classList.add('remove-quantity');
+    removeQuantity.setAttribute('aria-label', 'Decrease quantity');
 
     const quantity = document.createElement('span');
     quantity.classList.add('quantity');

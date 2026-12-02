@@ -18,28 +18,21 @@ main{
   gap: 64px;
 }
 .browse-btn{
-  text-align: center;
-  color: black;
-  border: solid 1px;
-  padding: 8px 16px;
-  border-radius: 8px;
-  background: var(--button);
-  font-weight: 700;
-  font-size: 1rem;
-  font-family: var(--body_font);
   width: clamp(233px, 25vw, 250px);
   justify-self: center;
+  height: fit-content;
 }
 main section{
   justify-content: center;
   text-align: center;
 }
-main button {
+.log-out-btn {
   border: none;
   background: inherit;
   font-weight: 700;
   font-size: 16px;
   font-family: var(--body_font);
+  height: fit-content;
 }
 /* Ordered list */
 .product-list{

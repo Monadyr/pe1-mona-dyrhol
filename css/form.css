@@ -37,20 +37,9 @@ h2{
   margin-top: 1rem;
 }
 
-.form-btn {
-  width: 100%;
-  background: var(--button);
-  padding: 8px 16px;
-  border: solid 1px;
-  border-radius: 8px;
-  font-weight: 700;
-  font-family: var(--body_font);
-  font-size: 1rem;
-}
-
 .link-section{
-  font-family: var(--body_font);
   text-align: center;
+  margin-top: 32px;
 }
 .link-section p {
   font-weight: 600;
@@ -58,25 +47,11 @@ h2{
 }
 .link-section a {
   display: block;
-  text-align: center;
   text-decoration: none;
-  color: black;
-  border: solid 1px;
-  padding: 8px 16px;
-  border-radius: 8px;
-  background: var(--button);
-  font-weight: 700;
   width: 100%;
-  font-size: 1rem;
+  margin-top: 1rem;
 }
-.form-btn:hover,
-.link-section a:hover{
-  background: var(--button_hover);
-}
-.form-btn:active,
-.link-section a:active{
-  color: var(--text_hover);
-}
+
 @media(min-width: 700px){
   .form-btn,
   .link-section a,

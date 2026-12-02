@@ -52,10 +52,3 @@ h2{
   font-weight: 700;
   font-size: clamp(16px, 2vw, 20px);
 }
-.shop-more-btn{
-  padding: 8px 16px;
-  border-radius: 8px;
-  border: solid 1px;
-  background-color: var(--button);
-  text-align: center;
-}

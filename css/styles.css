@@ -25,6 +25,7 @@ body{
 main{
   width: clamp(290px, 92%, 1200px);
   margin: 0 auto;
+  min-height: 100vh;
 }
 
 /* -- Screen Readers -- */
@@ -39,7 +40,6 @@ main{
 }
 
 /* -- loading spinner -- */
-
 .spinner {
     border: 5px solid var(--text_hover); 
     border-top: 5px solid transparent;
@@ -48,6 +48,47 @@ main{
     height: 50px;
     animation: spin 1s linear infinite;
     margin: 2rem auto; 
+}
+
+/* -- Buttons -- */
+.browse-btn,
+.shop-more-btn,
+.add-cart-btn,
+.form-btn,
+.link-section a,
+.purchase-btn,
+.back-cart-btn,
+.checkout-btn {
+  padding: 8px 16px;
+  border: 1px solid black;
+  border-radius: 8px;
+  background-color: var(--button);
+  text-align: center;
+  color: black;
+  font-weight: 700;
+  font-size: 16px;
+  font-family: var(--body_font);
+  cursor: pointer;
+}
+.browse-btn:hover,
+.shop-more-btn:hover,
+.add-cart-btn:hover,
+.form-btn:hover,
+.link-section a:hover,
+.purchase-btn:hover,
+.back-cart-btn:hover,
+.checkout-btn:hover {
+  background-color: var(--button_hover);
+}
+.browse-btn:active,
+.shop-more-btn:active,
+.add-cart-btn:active,
+.form-btn:active,
+.link-section a:active,
+.purchase-btn:active,
+.back-cart-btn:active,
+.checkout-btn:active {
+  color: var(--text_hover);
 }
 
 @keyframes spin {

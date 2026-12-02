@@ -10,11 +10,12 @@
 .product-card--detail img {
   display: block;
   max-width: 450px;
-
-  object-fit: cover;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   width: 100%;
   height: auto;
   margin: 0 auto;
+  background: transparent;
 }
 .product-card--detail .info-container{
   display: grid;
@@ -68,14 +69,7 @@
   margin: 4rem auto;
 }
 .add-cart-btn {
-  padding: 8px 16px;
   width: 233px;
-  border: solid 1px #000;
-  border-radius: 8px;
-  background-color: var(--button);
-  font-size: 1rem;
-  font-weight: 700;
-  cursor: pointer;
 }
 .share-container{
   position: relative;
