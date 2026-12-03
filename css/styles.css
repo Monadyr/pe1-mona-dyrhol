@@ -58,7 +58,8 @@ main{
 .link-section a,
 .purchase-btn,
 .back-cart-btn,
-.checkout-btn {
+.checkout-btn,
+.view-product-btn {
   padding: 8px 16px;
   border: 1px solid black;
   border-radius: 8px;
@@ -77,7 +78,8 @@ main{
 .link-section a:hover,
 .purchase-btn:hover,
 .back-cart-btn:hover,
-.checkout-btn:hover {
+.checkout-btn:hover,
+.view-product-btn:hover {
   background-color: var(--button_hover);
 }
 .browse-btn:active,
@@ -87,7 +89,8 @@ main{
 .link-section a:active,
 .purchase-btn:active,
 .back-cart-btn:active,
-.checkout-btn:active {
+.checkout-btn:active,
+.view-product-btn:active {
   color: var(--text_hover);
 }
 

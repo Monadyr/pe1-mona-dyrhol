@@ -39,6 +39,12 @@ function renderProductCarousel(products) {
   carouselProducts.forEach((product, index) => {
     const productCard = createProductCard(product);
 
+    const viewProduct = document.createElement("span");
+    viewProduct.classList.add("view-product-btn");
+    viewProduct.textContent = "View product";
+
+    productCard.appendChild(viewProduct);
+
     if (index < 3 || index >= 6) {
       productCard.setAttribute("aria-hidden", "true");
       productCard.inert = true;

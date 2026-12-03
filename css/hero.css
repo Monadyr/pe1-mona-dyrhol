@@ -26,8 +26,17 @@
   justify-self: center;
   align-self: center;
   margin: 2rem;
+  backdrop-filter: blur(10px);
+  transition: backdrop-filter 0.5s ease;
 }
 
+@media(min-width: 450px){
+  .hero-slogan{
+    justify-self: center;
+    align-self: center;
+    backdrop-filter: blur(0px);
+  }
+}
 @media(min-width: 850px){
   .hero-section{
     background-image: url('../assets/hero-desktop.webp');
@@ -67,6 +76,9 @@
   gap: 1rem;
 }
 
+.view-product-btn{
+  margin-top: 8px;
+}
 /* Product carousel */
 .product-carousel {
   display: flex;

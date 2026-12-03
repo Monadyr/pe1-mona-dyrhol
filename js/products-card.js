@@ -100,6 +100,7 @@ export function createProductCard(product, type = 'default', productPath = '.') 
     const link = document.createElement('a');
     link.href = `${productPath}/product/index.html?id=${product.id}`;
     link.classList.add('product-link-cart');
+    link.setAttribute('aria-label', `View product: ${product.title}`);
 
     const quantityWrapper = document.createElement('div');
     quantityWrapper.classList.add('quantity-wrapper');
@@ -154,6 +155,7 @@ export function createProductCard(product, type = 'default', productPath = '.') 
     const link = document.createElement('a');
     link.href = `${productPath}/product/index.html?id=${product.id}`;
     link.classList.add('product-link');
+    link.setAttribute('aria-label', `View product: ${product.title}`);
 
     link.appendChild(productCard);
 
