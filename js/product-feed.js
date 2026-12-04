@@ -184,7 +184,6 @@ async function startApp() {
 
     navLinks("./account", "./category"); //navigation bar
   } catch (error) {
-    console.error(error);
     const errorMsg = "<p>Could not load products. Please try again later.</p>";
 
     productCarousel.innerHTML = errorMsg;

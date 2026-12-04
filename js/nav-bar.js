@@ -83,7 +83,6 @@ async function searchBar (productPath){
 
   searchInput.addEventListener('input', () =>{
     const searchValue = searchInput.value.trim().toLowerCase();
-    console.log(searchValue)
 
     searchResult.innerHTML = "";
 

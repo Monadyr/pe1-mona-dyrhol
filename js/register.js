@@ -61,7 +61,6 @@ async function createNewUser(event) {
     // Send user to login page if success
     window.location.href = './login.html';
   }catch(error){
-    console.log(error)
     errorMsg.textContent = error.message;
   }
 }

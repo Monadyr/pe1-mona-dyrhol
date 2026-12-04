@@ -34,7 +34,6 @@ async function logIn(event) {
     const result = await response.json();
 
     if(!response.ok) {
-      console.error(result.errors);
 
     throw new Error(result.errors?.[0]?.message || 'Invalid mail or password.');
     }
@@ -47,7 +46,6 @@ async function logIn(event) {
     // Send user to profile page if success
     window.location.href = './profile.html';
   }catch(error){
-    console.log(error)
     errorMsg.textContent = error.message;
   }
 }

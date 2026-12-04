@@ -52,3 +52,6 @@ h2{
   font-weight: 700;
   font-size: clamp(16px, 2vw, 20px);
 }
+.shop-more-btn{
+  height: fit-content;
+}
