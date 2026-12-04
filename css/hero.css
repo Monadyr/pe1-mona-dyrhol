@@ -84,6 +84,7 @@
   display: flex;
   width: calc(251px + (100vw - 390px) * 0.73);
   overflow-x: hidden;
+  gap: 16px;
 }
 @media(min-width: 390px){
   .product-carousel{
